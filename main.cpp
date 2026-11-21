@@ -2,14 +2,12 @@
 #include "Cuboid.h"
 #include "Light.h"
 #include "Fan.h"
-#include <cstdlib>
-#include <iostream>
 
 Fan fan = Fan();
 
-float rotX = 0,o=140;
-float rotY = 0;
-float further = 0;
+float transX = 0, transY = 0, transZ = 0;
+float rotX = 0, rotY = 0;
+float openning = fan.maxOpenning;
 bool   isDragging = false;
 double lastMouseX = 0.0, lastMouseY = 0.0;
 
@@ -19,8 +17,8 @@ void cursorPositionCallback(GLFWwindow* window, double xposition, double ypositi
     {
         float dx = static_cast<float>(xposition - lastMouseX);
         float dy = static_cast<float>(yposition - lastMouseY);
-        rotY += dx * 0.5f;
-        rotX += dy * 0.5f;
+        rotX += dx * 0.5f;
+        rotY += dy ;
     }
     lastMouseX = xposition;
     lastMouseY = yposition;
@@ -40,14 +38,14 @@ void keyCallback(GLFWwindow* window, int key, int scancode, int action, int mods
     if (action != GLFW_PRESS && action != GLFW_REPEAT)
         return;
 
-    if      (key == GLFW_KEY_RIGHT)  rotY += 5.0f;
-    else if (key == GLFW_KEY_LEFT)   rotY -= 5.0f;
-    else if (key == GLFW_KEY_UP)     rotX -= 5.0f;
-    else if (key == GLFW_KEY_DOWN)   rotX += 5.0f;
-    else if (key == 79)   o-=3;
-    else if (key == 79)   o+=3;
-    else if (key == 87)   further -= 0.4;
-    else if (key == 83)   further += 0.4;
+    if      (key == GLFW_KEY_RIGHT)  transY += 5.0f;
+    else if (key == GLFW_KEY_LEFT)   transY -= 5.0f;
+    else if (key == GLFW_KEY_UP)     transX -= 5.0f;
+    else if (key == GLFW_KEY_DOWN)   transX += 5.0f;
+    else if (key == 87)   transZ -= 0.4;
+    else if (key == 83)   transZ += 0.4;
+    else if (key == 45)   openning = std::max(openning-3,0.0f);
+    else if (key == 61)   openning = std::min(openning+3,fan.maxOpenning);
     else if (key == GLFW_KEY_ESCAPE) glfwSetWindowShouldClose(window, GLFW_TRUE);
     else std::cout<<key;
 }
@@ -58,7 +56,7 @@ int main()
         return EXIT_FAILURE;
     glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 2);
     glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 1);
-    GLFWwindow* window = glfwCreateWindow(800, 800, "Cuboid", nullptr, nullptr);
+    GLFWwindow* window = glfwCreateWindow(800, 800, "Fan", nullptr, nullptr);
     if (!window)
     {
         glfwTerminate();
@@ -76,7 +74,7 @@ int main()
     glDepthFunc(GL_LESS);
 
 
-    Light::setLightPos(0,1,-4);
+    Light::setLightPos(1,2,0);
     Light::lightInit();
 
     while (!glfwWindowShouldClose(window))
@@ -100,17 +98,20 @@ int main()
         //no traslations
         Light::drawLightSource();
 
-        // glTranslatef(cuboid.center.x, cuboid.center.y, cuboid.center.z);
-        // glRotatef(10, 1.0f, 0.0f, 0.0f);
-        // glRotatef(20, 0.0f, 1.0f, 0.0f);
-        // glTranslatef(-cuboid.center.x, -cuboid.center.y, -cuboid.center.z);
+        glTranslatef(transY/100,-transX/100,transZ);
 
-        glTranslatef(rotY/100,-rotX/100,further);
+        glPushMatrix();
+        glTranslatef(fan.center.x, fan.center.y, fan.center.z);
+        glRotatef(rotY, 1.0f, 0.0f, 0.0f);
+        glRotatef(rotX, 0.0f, 1.0f, 0.0f);
+        glTranslatef(-fan.center.x, -fan.center.y, -fan.center.z);
+
         
         //with translations
-        fan.setOpenning(o);
+        fan.setOpenning(openning);
         fan.draw();
 
+        glPopMatrix();
         glfwSwapBuffers(window);
         glfwPollEvents();
     }

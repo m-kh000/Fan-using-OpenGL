@@ -6,11 +6,14 @@ public:
     Fan();
     Fan(Point pivot);
 
-    const Point pivotFront;
+    const Point pivotFront, center;
     const float depthOfPetal;
     const int numOfPetals;
-    float openningAngle;
     const float maxOpenning;
+    const float petalWidth;
+    const float petalLength;
+    const float fabricCutRadius;
+    float openningAngle;
 
     void draw();
     void setOpenning(float angle);
@@ -18,5 +21,6 @@ public:
 private:
     void drawHandle();
     void drawPivot();
-    void drawPetalsAndSurface();
+    void drawPetals();
+    void drawSurface();
 };
