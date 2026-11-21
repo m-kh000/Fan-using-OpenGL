@@ -17,7 +17,7 @@ void Cuboid::draw() const
     const float z0 = center.z - depth  / 2, z1 = center.z + depth  / 2;
 
     glBegin(GL_QUADS);
-    glColor3f(0.9,0.8,0.6);
+    glColor3f(0.6,0.5,0.3);
     // front 
     glNormal3f(0,0,1);
     glVertex3f(x0, y0, z1); glVertex3f(x1, y0, z1);

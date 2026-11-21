@@ -4,7 +4,8 @@
 #include <cstdlib>
 #include <iostream>
 
-Cuboid cuboid(2,3,2,Point());                                    
+Cuboid cuboid(2,3,2,Point());   
+
 
 float rotX = 0;
 float rotY = 0;
@@ -71,6 +72,8 @@ int main()
     glEnable(GL_DEPTH_TEST);
     glDepthFunc(GL_LESS);
 
+
+    Light::setLightPos(0,5,-4);
     Light::lightInit();
 
     while (!glfwWindowShouldClose(window))
@@ -91,6 +94,9 @@ int main()
         glLoadIdentity();
         glTranslatef(0.0f, 0.0f, -6.0f);            // move the camera back
 
+        //no traslations
+        Light::drawLightSource();
+
         glTranslatef(cuboid.center.x, cuboid.center.y, cuboid.center.z);
         glRotatef(10, 1.0f, 0.0f, 0.0f);
         glRotatef(20, 0.0f, 1.0f, 0.0f);
@@ -98,6 +104,7 @@ int main()
 
         glTranslatef(rotY/100,-rotX/100,further);
         
+        //with translations
         cuboid.draw();
 
         glfwSwapBuffers(window);
