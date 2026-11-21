@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild"
+CMAKE_SOURCE_DIR = "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild"
+CMAKE_BINARY_DIR = "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild"
 
 # Utility rule file for glfw-populate.
 
@@ -77,57 +77,57 @@ CMakeFiles/glfw-populate-complete: glfw-populate-prefix/src/glfw-populate-stamp/
 CMakeFiles/glfw-populate-complete: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build
 CMakeFiles/glfw-populate-complete: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install
 CMakeFiles/glfw-populate-complete: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Completed 'glfw-populate'"
-	/usr/bin/cmake -E make_directory "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles"
-	/usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete"
-	/usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Completed 'glfw-populate'"
+	/usr/bin/cmake -E make_directory "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles"
+	/usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete"
+	/usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "No build step for 'glfw-populate'"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "No build step for 'glfw-populate'"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure: glfw-populate-prefix/tmp/glfw-populate-cfgcmd.txt
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "No configure step for 'glfw-populate'"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "No configure step for 'glfw-populate'"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download: glfw-populate-prefix/src/glfw-populate-stamp/download-glfw-populate.cmake
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-urlinfo.txt
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Performing download step (download, verify and extract) for 'glfw-populate'"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps" && /usr/bin/cmake -P "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/download-glfw-populate.cmake"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps" && /usr/bin/cmake -P "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/verify-glfw-populate.cmake"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps" && /usr/bin/cmake -P "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/extract-glfw-populate.cmake"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps" && /usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Performing download step (download, verify and extract) for 'glfw-populate'"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps" && /usr/bin/cmake -P "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/download-glfw-populate.cmake"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps" && /usr/bin/cmake -P "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/verify-glfw-populate.cmake"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps" && /usr/bin/cmake -P "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/extract-glfw-populate.cmake"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps" && /usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "No install step for 'glfw-populate'"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "No install step for 'glfw-populate'"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Creating directories for 'glfw-populate'"
-	/usr/bin/cmake -Dcfgdir= -P "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-mkdirs.cmake"
-	/usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Creating directories for 'glfw-populate'"
+	/usr/bin/cmake -Dcfgdir= -P "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-mkdirs.cmake"
+	/usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch-info.txt
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "No patch step for 'glfw-populate'"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "No patch step for 'glfw-populate'"
 	/usr/bin/cmake -E echo_append
-	/usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch"
+	/usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "No test step for 'glfw-populate'"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "No test step for 'glfw-populate'"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E echo_append
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build" && /usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test"
 
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update-info.txt
 glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update: glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "No update step for 'glfw-populate'"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "No update step for 'glfw-populate'"
 	/usr/bin/cmake -E echo_append
-	/usr/bin/cmake -E touch "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update"
+	/usr/bin/cmake -E touch "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update"
 
 glfw-populate: CMakeFiles/glfw-populate
 glfw-populate: CMakeFiles/glfw-populate-complete
@@ -151,6 +151,6 @@ CMakeFiles/glfw-populate.dir/clean:
 .PHONY : CMakeFiles/glfw-populate.dir/clean
 
 CMakeFiles/glfw-populate.dir/depend:
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate.dir/DependInfo.cmake" "--color=$(COLOR)"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate.dir/DependInfo.cmake" "--color=$(COLOR)"
 .PHONY : CMakeFiles/glfw-populate.dir/depend
 

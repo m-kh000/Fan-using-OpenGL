@@ -13,6 +13,7 @@ public:
     const float maxOpenning;
 
     void draw();
+    void setOpenning(float angle);
 
 private:
     void drawHandle();

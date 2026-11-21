@@ -1,8 +1,9 @@
 CMakeFiles/app.dir/Color.cpp.o: \
- /home/mk/Desktop/cpp\ and\ opengl/Color.cpp /usr/include/stdc-predef.h \
- /home/mk/Desktop/cpp\ and\ opengl/Color.h \
- /home/mk/Desktop/cpp\ and\ opengl/gfx.h \
- /home/mk/Desktop/cpp\ and\ opengl/build/_deps/glfw-src/include/GLFW/glfw3.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.cpp \
+ /usr/include/stdc-predef.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/gfx.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/build/_deps/glfw-src/include/GLFW/glfw3.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \

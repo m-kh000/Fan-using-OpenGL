@@ -3,9 +3,9 @@
 # No other meaning or use of this file is supported.
 
 method=url
-command=/usr/bin/cmake;-P;/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/download-glfw-populate.cmake;COMMAND;/usr/bin/cmake;-P;/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/verify-glfw-populate.cmake;COMMAND;/usr/bin/cmake;-P;/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/extract-glfw-populate.cmake
-source_dir=/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src
-work_dir=/home/mk/Desktop/cpp and opengl/build/_deps
+command=/usr/bin/cmake;-P;/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/download-glfw-populate.cmake;COMMAND;/usr/bin/cmake;-P;/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/verify-glfw-populate.cmake;COMMAND;/usr/bin/cmake;-P;/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/extract-glfw-populate.cmake
+source_dir=/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src
+work_dir=/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps
 url(s)=https://github.com/glfw/glfw/archive/refs/tags/3.4.zip
 hash=
 no_extract=

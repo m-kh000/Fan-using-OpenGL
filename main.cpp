@@ -7,7 +7,7 @@
 
 Fan fan = Fan();
 
-float rotX = 0;
+float rotX = 0,o=140;
 float rotY = 0;
 float further = 0;
 bool   isDragging = false;
@@ -44,9 +44,12 @@ void keyCallback(GLFWwindow* window, int key, int scancode, int action, int mods
     else if (key == GLFW_KEY_LEFT)   rotY -= 5.0f;
     else if (key == GLFW_KEY_UP)     rotX -= 5.0f;
     else if (key == GLFW_KEY_DOWN)   rotX += 5.0f;
-    else if (key == 87)   further += 0.2;
-    else if (key == 83)   further -= 0.2;
+    else if (key == 79)   o-=3;
+    else if (key == 79)   o+=3;
+    else if (key == 87)   further -= 0.4;
+    else if (key == 83)   further += 0.4;
     else if (key == GLFW_KEY_ESCAPE) glfwSetWindowShouldClose(window, GLFW_TRUE);
+    else std::cout<<key;
 }
 
 int main()
@@ -92,7 +95,7 @@ int main()
 
         glMatrixMode(GL_MODELVIEW);
         glLoadIdentity();
-        glTranslatef(0.0f, 0.0f, -6.0f);            // move the camera back
+        glTranslatef(0.0f, 0.0f, -30.0f);            // move the camera back
 
         //no traslations
         Light::drawLightSource();
@@ -105,6 +108,7 @@ int main()
         glTranslatef(rotY/100,-rotX/100,further);
         
         //with translations
+        fan.setOpenning(o);
         fan.draw();
 
         glfwSwapBuffers(window);

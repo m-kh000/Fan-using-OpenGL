@@ -2,37 +2,37 @@
 	"sources" : 
 	[
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test.rule"
 		},
 		{
-			"file" : "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update.rule"
+			"file" : "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update.rule"
 		}
 	],
 	"target" : 

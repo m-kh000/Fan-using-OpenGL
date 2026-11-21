@@ -1,6 +1,8 @@
-CMakeFiles/app.dir/main.cpp.o: /home/mk/Desktop/cpp\ and\ opengl/main.cpp \
- /usr/include/stdc-predef.h /home/mk/Desktop/cpp\ and\ opengl/gfx.h \
- /home/mk/Desktop/cpp\ and\ opengl/build/_deps/glfw-src/include/GLFW/glfw3.h \
+CMakeFiles/app.dir/main.cpp.o: \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/main.cpp \
+ /usr/include/stdc-predef.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/gfx.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/build/_deps/glfw-src/include/GLFW/glfw3.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
@@ -20,9 +22,11 @@ CMakeFiles/app.dir/main.cpp.o: /home/mk/Desktop/cpp\ and\ opengl/main.cpp \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h /usr/include/GL/glu.h \
  /usr/include/GL/gl.h /usr/include/GL/glext.h \
  /usr/include/KHR/khrplatform.h \
- /home/mk/Desktop/cpp\ and\ opengl/Cuboid.h \
- /home/mk/Desktop/cpp\ and\ opengl/Point.h \
- /home/mk/Desktop/cpp\ and\ opengl/Light.h /usr/include/c++/13/cstdlib \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Cuboid.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Point.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Light.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.h \
+ /usr/include/c++/13/cstdlib \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \

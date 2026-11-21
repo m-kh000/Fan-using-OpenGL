@@ -5,8 +5,8 @@ cmake_minimum_required(VERSION 3.5)
 
 # Make file names absolute:
 #
-get_filename_component(filename "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-subbuild/glfw-populate-prefix/src/3.4.zip" ABSOLUTE)
-get_filename_component(directory "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src" ABSOLUTE)
+get_filename_component(filename "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/glfw-populate-prefix/src/3.4.zip" ABSOLUTE)
+get_filename_component(directory "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src" ABSOLUTE)
 
 message(STATUS "extracting...
      src='${filename}'

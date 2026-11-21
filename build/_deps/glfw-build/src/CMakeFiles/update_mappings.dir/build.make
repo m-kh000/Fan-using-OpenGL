@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/mk/Desktop/cpp and opengl"
+CMAKE_SOURCE_DIR = "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/mk/Desktop/cpp and opengl/build"
+CMAKE_BINARY_DIR = "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build"
 
 # Utility rule file for update_mappings.
 
@@ -67,8 +67,8 @@ include _deps/glfw-build/src/CMakeFiles/update_mappings.dir/compiler_depend.make
 include _deps/glfw-build/src/CMakeFiles/update_mappings.dir/progress.make
 
 _deps/glfw-build/src/CMakeFiles/update_mappings:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/mk/Desktop/cpp and opengl/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Updating gamepad mappings from upstream repository"
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src/src" && /usr/bin/cmake -P "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src/CMake/GenerateMappings.cmake" mappings.h.in mappings.h
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Updating gamepad mappings from upstream repository"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/src" && /usr/bin/cmake -P "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/CMake/GenerateMappings.cmake" mappings.h.in mappings.h
 
 update_mappings: _deps/glfw-build/src/CMakeFiles/update_mappings
 update_mappings: _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make
@@ -79,10 +79,10 @@ _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build: update_mappings
 .PHONY : _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build
 
 _deps/glfw-build/src/CMakeFiles/update_mappings.dir/clean:
-	cd "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build/src" && $(CMAKE_COMMAND) -P CMakeFiles/update_mappings.dir/cmake_clean.cmake
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build/src" && $(CMAKE_COMMAND) -P CMakeFiles/update_mappings.dir/cmake_clean.cmake
 .PHONY : _deps/glfw-build/src/CMakeFiles/update_mappings.dir/clean
 
 _deps/glfw-build/src/CMakeFiles/update_mappings.dir/depend:
-	cd "/home/mk/Desktop/cpp and opengl/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/home/mk/Desktop/cpp and opengl" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src/src" "/home/mk/Desktop/cpp and opengl/build" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build/src" "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build/src/CMakeFiles/update_mappings.dir/DependInfo.cmake" "--color=$(COLOR)"
+	cd "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/src" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build/src" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build/src/CMakeFiles/update_mappings.dir/DependInfo.cmake" "--color=$(COLOR)"
 .PHONY : _deps/glfw-build/src/CMakeFiles/update_mappings.dir/depend
 

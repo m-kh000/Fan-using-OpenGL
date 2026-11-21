@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -DHAVE_MEMFD_CREATE -D_DEFAULT_SOURCE -D_GLFW_WAYLAND -D_GLFW_X11
 
-C_INCLUDES = -I"/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src/include" -I"/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src/src" -I"/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build/src"
+C_INCLUDES = -I"/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/include" -I"/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/src" -I"/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build/src"
 
 C_FLAGS = -std=c99 -fPIC -Wall
 

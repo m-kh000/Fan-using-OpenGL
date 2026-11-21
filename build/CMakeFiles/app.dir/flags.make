@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I"/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src/include"
+CXX_INCLUDES = -I"/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/include"
 
 CXX_FLAGS = -std=gnu++17
 

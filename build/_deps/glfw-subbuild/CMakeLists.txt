@@ -20,8 +20,8 @@ project(glfw-populate NONE)
 include(ExternalProject)
 ExternalProject_Add(glfw-populate
                      "UPDATE_DISCONNECTED" "False" "DOWNLOAD_EXTRACT_TIMESTAMP" "TRUE" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "URL" "https://github.com/glfw/glfw/archive/refs/tags/3.4.zip"
-                    SOURCE_DIR          "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-src"
-                    BINARY_DIR          "/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build"
+                    SOURCE_DIR          "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src"
+                    BINARY_DIR          "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build"
                     CONFIGURE_COMMAND   ""
                     BUILD_COMMAND       ""
                     INSTALL_COMMAND     ""

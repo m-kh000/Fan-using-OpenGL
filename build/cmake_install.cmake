@@ -1,4 +1,4 @@
-# Install script for directory: /home/mk/Desktop/cpp and opengl
+# Install script for directory: /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,7 +44,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build/cmake_install.cmake")
+  include("/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -55,5 +55,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/mk/Desktop/cpp and opengl/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -1,4 +1,4 @@
-# Install script for directory: /home/mk/Desktop/cpp and opengl/build/_deps/glfw-src
+# Install script for directory: /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,6 +44,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/home/mk/Desktop/cpp and opengl/build/_deps/glfw-build/src/cmake_install.cmake")
+  include("/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-build/src/cmake_install.cmake")
 endif()
 

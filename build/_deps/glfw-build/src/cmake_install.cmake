@@ -1,4 +1,4 @@
-# Install script for directory: /home/mk/Desktop/cpp and opengl/build/_deps/glfw-src/src
+# Install script for directory: /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

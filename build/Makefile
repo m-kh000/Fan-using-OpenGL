@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/mk/Desktop/cpp and opengl"
+CMAKE_SOURCE_DIR = "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/mk/Desktop/cpp and opengl/build"
+CMAKE_BINARY_DIR = "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build"
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/home/mk/Desktop/cpp and opengl/build/CMakeFiles" "/home/mk/Desktop/cpp and opengl/build//CMakeFiles/progress.marks"
+	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build//CMakeFiles/progress.marks"
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/home/mk/Desktop/cpp and opengl/build/CMakeFiles" 0
+	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" 0
 .PHONY : all
 
 # The main clean target
@@ -203,6 +203,54 @@ Cuboid.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Cuboid.cpp.s
 .PHONY : Cuboid.cpp.s
 
+Fan.o: Fan.cpp.o
+.PHONY : Fan.o
+
+# target to build an object file
+Fan.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Fan.cpp.o
+.PHONY : Fan.cpp.o
+
+Fan.i: Fan.cpp.i
+.PHONY : Fan.i
+
+# target to preprocess a source file
+Fan.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Fan.cpp.i
+.PHONY : Fan.cpp.i
+
+Fan.s: Fan.cpp.s
+.PHONY : Fan.s
+
+# target to generate assembly for a file
+Fan.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Fan.cpp.s
+.PHONY : Fan.cpp.s
+
+Helper.o: Helper.cpp.o
+.PHONY : Helper.o
+
+# target to build an object file
+Helper.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Helper.cpp.o
+.PHONY : Helper.cpp.o
+
+Helper.i: Helper.cpp.i
+.PHONY : Helper.i
+
+# target to preprocess a source file
+Helper.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Helper.cpp.i
+.PHONY : Helper.cpp.i
+
+Helper.s: Helper.cpp.s
+.PHONY : Helper.s
+
+# target to generate assembly for a file
+Helper.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Helper.cpp.s
+.PHONY : Helper.cpp.s
+
 Light.o: Light.cpp.o
 .PHONY : Light.o
 
@@ -292,6 +340,12 @@ help:
 	@echo "... Cuboid.o"
 	@echo "... Cuboid.i"
 	@echo "... Cuboid.s"
+	@echo "... Fan.o"
+	@echo "... Fan.i"
+	@echo "... Fan.s"
+	@echo "... Helper.o"
+	@echo "... Helper.i"
+	@echo "... Helper.s"
 	@echo "... Light.o"
 	@echo "... Light.i"
 	@echo "... Light.s"

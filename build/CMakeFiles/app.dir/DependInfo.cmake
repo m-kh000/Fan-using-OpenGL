@@ -8,11 +8,13 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/mk/Desktop/cpp and opengl/Color.cpp" "CMakeFiles/app.dir/Color.cpp.o" "gcc" "CMakeFiles/app.dir/Color.cpp.o.d"
-  "/home/mk/Desktop/cpp and opengl/Cuboid.cpp" "CMakeFiles/app.dir/Cuboid.cpp.o" "gcc" "CMakeFiles/app.dir/Cuboid.cpp.o.d"
-  "/home/mk/Desktop/cpp and opengl/Light.cpp" "CMakeFiles/app.dir/Light.cpp.o" "gcc" "CMakeFiles/app.dir/Light.cpp.o.d"
-  "/home/mk/Desktop/cpp and opengl/Point.cpp" "CMakeFiles/app.dir/Point.cpp.o" "gcc" "CMakeFiles/app.dir/Point.cpp.o.d"
-  "/home/mk/Desktop/cpp and opengl/main.cpp" "CMakeFiles/app.dir/main.cpp.o" "gcc" "CMakeFiles/app.dir/main.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Color.cpp" "CMakeFiles/app.dir/Color.cpp.o" "gcc" "CMakeFiles/app.dir/Color.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Cuboid.cpp" "CMakeFiles/app.dir/Cuboid.cpp.o" "gcc" "CMakeFiles/app.dir/Cuboid.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.cpp" "CMakeFiles/app.dir/Fan.cpp.o" "gcc" "CMakeFiles/app.dir/Fan.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Helper.cpp" "CMakeFiles/app.dir/Helper.cpp.o" "gcc" "CMakeFiles/app.dir/Helper.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Light.cpp" "CMakeFiles/app.dir/Light.cpp.o" "gcc" "CMakeFiles/app.dir/Light.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Point.cpp" "CMakeFiles/app.dir/Point.cpp.o" "gcc" "CMakeFiles/app.dir/Point.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/main.cpp" "CMakeFiles/app.dir/main.cpp.o" "gcc" "CMakeFiles/app.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.
