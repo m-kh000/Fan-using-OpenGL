@@ -1,11 +1,11 @@
 #include "gfx.h"
 #include "Cuboid.h"
 #include "Light.h"
+#include "Fan.h"
 #include <cstdlib>
 #include <iostream>
 
-Cuboid cuboid(2,3,2,Point());   
-
+Fan fan = Fan();
 
 float rotX = 0;
 float rotY = 0;
@@ -73,7 +73,7 @@ int main()
     glDepthFunc(GL_LESS);
 
 
-    Light::setLightPos(0,5,-4);
+    Light::setLightPos(0,1,-4);
     Light::lightInit();
 
     while (!glfwWindowShouldClose(window))
@@ -97,15 +97,15 @@ int main()
         //no traslations
         Light::drawLightSource();
 
-        glTranslatef(cuboid.center.x, cuboid.center.y, cuboid.center.z);
-        glRotatef(10, 1.0f, 0.0f, 0.0f);
-        glRotatef(20, 0.0f, 1.0f, 0.0f);
-        glTranslatef(-cuboid.center.x, -cuboid.center.y, -cuboid.center.z);
+        // glTranslatef(cuboid.center.x, cuboid.center.y, cuboid.center.z);
+        // glRotatef(10, 1.0f, 0.0f, 0.0f);
+        // glRotatef(20, 0.0f, 1.0f, 0.0f);
+        // glTranslatef(-cuboid.center.x, -cuboid.center.y, -cuboid.center.z);
 
         glTranslatef(rotY/100,-rotX/100,further);
         
         //with translations
-        cuboid.draw();
+        fan.draw();
 
         glfwSwapBuffers(window);
         glfwPollEvents();

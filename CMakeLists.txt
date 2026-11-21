@@ -25,6 +25,8 @@ add_executable(app
     Point.cpp
     Color.cpp
     Light.cpp
+    Helper.cpp
+    Fan.cpp
 )
 
 target_link_libraries(app PRIVATE glfw OpenGL::GL OpenGL::GLU)
