@@ -183,4 +183,8 @@ CMakeFiles/app.dir/main.cpp.o: \
  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Point.h \
  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Light.h \
  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.h \
- /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.h
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.h \
+ /usr/include/c++/13/vector /usr/include/c++/13/bits/stl_uninitialized.h \
+ /usr/include/c++/13/bits/stl_vector.h \
+ /usr/include/c++/13/bits/stl_bvector.h \
+ /usr/include/c++/13/bits/vector.tcc

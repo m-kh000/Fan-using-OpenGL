@@ -508,12 +508,15 @@ CMakeFiles/app.dir/Fan.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphic
   /usr/include/c++/13/bits/specfun.h \
   /usr/include/c++/13/bits/std_abs.h \
   /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
   /usr/include/c++/13/bits/stl_construct.h \
   /usr/include/c++/13/bits/stl_function.h \
   /usr/include/c++/13/bits/stl_iterator.h \
   /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
   /usr/include/c++/13/bits/stl_iterator_base_types.h \
   /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
   /usr/include/c++/13/bits/streambuf.tcc \
   /usr/include/c++/13/bits/streambuf_iterator.h \
   /usr/include/c++/13/bits/string_view.tcc \
@@ -521,6 +524,7 @@ CMakeFiles/app.dir/Fan.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphic
   /usr/include/c++/13/bits/uses_allocator.h \
   /usr/include/c++/13/bits/uses_allocator_args.h \
   /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
   /usr/include/c++/13/cctype \
   /usr/include/c++/13/cerrno \
   /usr/include/c++/13/clocale \
@@ -567,6 +571,7 @@ CMakeFiles/app.dir/Fan.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphic
   /usr/include/c++/13/tuple \
   /usr/include/c++/13/type_traits \
   /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/vector \
   /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
@@ -1407,12 +1412,15 @@ CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphi
   /usr/include/c++/13/bits/specfun.h \
   /usr/include/c++/13/bits/std_abs.h \
   /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
   /usr/include/c++/13/bits/stl_construct.h \
   /usr/include/c++/13/bits/stl_function.h \
   /usr/include/c++/13/bits/stl_iterator.h \
   /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
   /usr/include/c++/13/bits/stl_iterator_base_types.h \
   /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
   /usr/include/c++/13/bits/streambuf.tcc \
   /usr/include/c++/13/bits/streambuf_iterator.h \
   /usr/include/c++/13/bits/string_view.tcc \
@@ -1420,6 +1428,7 @@ CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphi
   /usr/include/c++/13/bits/uses_allocator.h \
   /usr/include/c++/13/bits/uses_allocator_args.h \
   /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
   /usr/include/c++/13/cctype \
   /usr/include/c++/13/cerrno \
   /usr/include/c++/13/clocale \
@@ -1466,6 +1475,7 @@ CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphi
   /usr/include/c++/13/tuple \
   /usr/include/c++/13/type_traits \
   /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/vector \
   /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
@@ -1581,6 +1591,12 @@ CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphi
 /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Light.cpp:
 
 /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Helper.cpp:
+
+/usr/include/c++/13/vector:
+
+/usr/include/c++/13/bits/vector.tcc:
+
+/usr/include/c++/13/bits/stl_uninitialized.h:
 
 /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Helper.h:
 
@@ -1742,6 +1758,8 @@ CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphi
 
 /usr/include/c++/13/bits/locale_classes.tcc:
 
+/usr/include/c++/13/bits/stl_bvector.h:
+
 /usr/include/c++/13/bits/allocator.h:
 
 /usr/include/stdc-predef.h:
@@ -1753,6 +1771,8 @@ CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphi
 /usr/include/c++/13/bits/locale_classes.h:
 
 /usr/include/ctype.h:
+
+/usr/include/c++/13/bits/stl_vector.h:
 
 /usr/include/KHR/khrplatform.h:
 
