@@ -182,4 +182,5 @@ CMakeFiles/app.dir/main.cpp.o: \
  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Cuboid.h \
  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Point.h \
  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Light.h \
- /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.h
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.h \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.h

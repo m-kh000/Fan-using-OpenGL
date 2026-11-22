@@ -452,9 +452,11 @@ CMakeFiles/app.dir/Cuboid.cpp.o
 
 CMakeFiles/app.dir/Fan.cpp.o
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.cpp
+ /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Color.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Cuboid.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Helper.h
+ /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Light.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Point.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-src/include/GLFW/glfw3.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/gfx.h
@@ -1354,6 +1356,7 @@ CMakeFiles/app.dir/Point.cpp.o
 
 CMakeFiles/app.dir/main.cpp.o
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/main.cpp
+ /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Color.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Cuboid.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.h
  /mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Light.h

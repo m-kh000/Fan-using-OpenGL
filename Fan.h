@@ -1,10 +1,10 @@
 #include "Point.h"
+#include "Color.h"
 class Fan{
 
 public:
 
     Fan();
-    Fan(Point pivot);
 
     const Point pivotFront, center;
     const float depthOfPetal;
@@ -13,6 +13,7 @@ public:
     const float petalWidth;
     const float petalLength;
     const float fabricCutRadius;
+    const Color petalsColor, fabricColor, pivotColor;
     float openningAngle;
 
     void draw();

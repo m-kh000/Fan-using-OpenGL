@@ -1,18 +1,13 @@
 #include "Light.h"
 #include "Cuboid.h"
 
-GLfloat Light::pos[4] = {0.0f, 0.0f, 0.0f, 1.0f};
+GLfloat Light::pos[4] = {0, 0, 0, 1};
 
 void Light::lightInit()
 {
-    static const GLfloat lightAmb[]  = {0.4, 0.4, 0.4, 1.0};
-    static const GLfloat lightDiff[] = {0.9, 0.9, 0.9, 1.0};
-    static const GLfloat lightSpec[] = {0.5, 0.5, 0.5, 1.0};
-
-    static const GLfloat matAmb[]  = {0.0, 0.2, 0.0, 1.0};
-    static const GLfloat matDiff[] = {0.0, 0.8, 0.0, 1.0};
-    static const GLfloat matSpec[] = {1.0, 1.0, 1.0, 1.0};
-    static const GLfloat matShn[]  = {20};
+    static const GLfloat lightAmb[]  = {0.2, 0.2, 0.2, 1};
+    static const GLfloat lightDiff[] = {0.8, 0.8, 0.8, 1};
+    static const GLfloat lightSpec[] = {0.3, 0.3, 0.3, 1};
 
     glEnable(GL_LIGHTING);
     glEnable(GL_LIGHT0);
@@ -20,14 +15,9 @@ void Light::lightInit()
     glLightfv(GL_LIGHT0, GL_DIFFUSE, lightDiff);
     glLightfv(GL_LIGHT0, GL_SPECULAR, lightSpec);
 
-    glEnable(GL_COLOR_MATERIAL);
-    glMaterialfv(GL_FRONT_AND_BACK, GL_AMBIENT, matAmb);
-    glMaterialfv(GL_FRONT_AND_BACK, GL_DIFFUSE, matDiff);
-    glMaterialfv(GL_FRONT_AND_BACK, GL_SPECULAR, matSpec);
-    glMaterialfv(GL_FRONT_AND_BACK, GL_SHININESS, matShn);
-
     glLightfv(GL_LIGHT0, GL_POSITION, pos);
 
+    semiGlossyMatInit();
 }
 
 void Light::setLightPos(float x,float y, float z){
@@ -43,4 +33,36 @@ void Light::setLightPos(Point p){
 void Light::drawLightSource(){
     Cuboid c = Cuboid(0.1,0.1,0.1,Point(pos[0],pos[1],pos[2]));
     c.draw();
+}
+
+void Light::semiGlossyMatInit()
+{
+    static const GLfloat matAmb[]  = {0.18f, 0.08f, 0.03f, 1};
+    static const GLfloat matDiff[] = {0.8, 0.5, 0.7, 1};
+    static const GLfloat matSpec[] = {0.3, 0.3, 0.2, 1};
+    static const GLfloat matShn[]  = {45};
+
+    glEnable(GL_COLOR_MATERIAL);
+    glColorMaterial(GL_FRONT_AND_BACK, GL_AMBIENT_AND_DIFFUSE);
+
+    glMaterialfv(GL_FRONT_AND_BACK, GL_AMBIENT, matAmb);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_DIFFUSE, matDiff);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_SPECULAR, matSpec);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_SHININESS, matShn);
+}
+
+void Light::matteMatInit()
+{
+    static const GLfloat matAmb[]  = {0.2, 0.2, 0.2, 1};
+    static const GLfloat matDiff[] = {0.3, 0.3, 0.3, 1};
+    static const GLfloat matSpec[] = {0.02, 0.02, 0.02, 1};
+    static const GLfloat matShn[]  = {5};
+
+    glEnable(GL_COLOR_MATERIAL);
+    glColorMaterial(GL_FRONT_AND_BACK, GL_AMBIENT_AND_DIFFUSE);
+
+    glMaterialfv(GL_FRONT_AND_BACK, GL_AMBIENT, matAmb);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_DIFFUSE, matDiff);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_SPECULAR, matSpec);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_SHININESS, matShn);
 }

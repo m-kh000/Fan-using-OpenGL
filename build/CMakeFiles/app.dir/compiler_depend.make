@@ -449,9 +449,11 @@ CMakeFiles/app.dir/Cuboid.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ grap
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
 
 CMakeFiles/app.dir/Fan.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.cpp \
+  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Cuboid.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Helper.h \
+  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Light.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Point.h \
   _deps/glfw-src/include/GLFW/glfw3.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/gfx.h \
@@ -1347,6 +1349,7 @@ CMakeFiles/app.dir/Point.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graph
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
 
 CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/main.cpp \
+  /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Cuboid.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.h \
   /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Light.h \

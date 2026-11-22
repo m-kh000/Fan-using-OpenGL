@@ -7,6 +7,7 @@ Fan fan = Fan();
 
 float transX = 0, transY = 0, transZ = 0;
 float rotX = 0, rotY = 0;
+bool isOpenning = false, isClosing = false;
 float openning = fan.maxOpenning;
 bool   isDragging = false;
 double lastMouseX = 0.0, lastMouseY = 0.0;
@@ -46,6 +47,8 @@ void keyCallback(GLFWwindow* window, int key, int scancode, int action, int mods
     else if (key == 83)   transZ += 0.4;
     else if (key == 45)   openning = std::max(openning-3,0.0f);
     else if (key == 61)   openning = std::min(openning+3,fan.maxOpenning);
+    else if (key == 79)   isOpenning = true;
+    else if (key == 67)   isClosing = true;
     else if (key == GLFW_KEY_ESCAPE) glfwSetWindowShouldClose(window, GLFW_TRUE);
     else std::cout<<key;
 }
@@ -74,7 +77,7 @@ int main()
     glDepthFunc(GL_LESS);
 
 
-    Light::setLightPos(1,2,0);
+    Light::setLightPos(5,5,1);
     Light::lightInit();
 
     while (!glfwWindowShouldClose(window))
@@ -93,7 +96,7 @@ int main()
 
         glMatrixMode(GL_MODELVIEW);
         glLoadIdentity();
-        glTranslatef(0.0f, 0.0f, -30.0f);            // move the camera back
+        glTranslatef(0.0f, 0.0f, -10.0f);            // move the camera back
 
         //no traslations
         Light::drawLightSource();
@@ -108,6 +111,19 @@ int main()
 
         
         //with translations
+        if(isOpenning){
+            if(openning < fan.maxOpenning)
+                openning++;
+            else
+                isOpenning = false;
+        }
+        if(isClosing){
+            if(openning > 0)
+                openning--;
+            else
+                isClosing = false;
+        }
+        
         fan.setOpenning(openning);
         fan.draw();
 
