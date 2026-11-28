@@ -299,6 +299,78 @@ Point.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Point.cpp.s
 .PHONY : Point.cpp.s
 
+include/GLTexture.o: include/GLTexture.cpp.o
+.PHONY : include/GLTexture.o
+
+# target to build an object file
+include/GLTexture.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/GLTexture.cpp.o
+.PHONY : include/GLTexture.cpp.o
+
+include/GLTexture.i: include/GLTexture.cpp.i
+.PHONY : include/GLTexture.i
+
+# target to preprocess a source file
+include/GLTexture.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/GLTexture.cpp.i
+.PHONY : include/GLTexture.cpp.i
+
+include/GLTexture.s: include/GLTexture.cpp.s
+.PHONY : include/GLTexture.s
+
+# target to generate assembly for a file
+include/GLTexture.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/GLTexture.cpp.s
+.PHONY : include/GLTexture.cpp.s
+
+include/Model_3DS.o: include/Model_3DS.cpp.o
+.PHONY : include/Model_3DS.o
+
+# target to build an object file
+include/Model_3DS.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/Model_3DS.cpp.o
+.PHONY : include/Model_3DS.cpp.o
+
+include/Model_3DS.i: include/Model_3DS.cpp.i
+.PHONY : include/Model_3DS.i
+
+# target to preprocess a source file
+include/Model_3DS.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/Model_3DS.cpp.i
+.PHONY : include/Model_3DS.cpp.i
+
+include/Model_3DS.s: include/Model_3DS.cpp.s
+.PHONY : include/Model_3DS.s
+
+# target to generate assembly for a file
+include/Model_3DS.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/Model_3DS.cpp.s
+.PHONY : include/Model_3DS.cpp.s
+
+include/Texture.o: include/Texture.cpp.o
+.PHONY : include/Texture.o
+
+# target to build an object file
+include/Texture.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/Texture.cpp.o
+.PHONY : include/Texture.cpp.o
+
+include/Texture.i: include/Texture.cpp.i
+.PHONY : include/Texture.i
+
+# target to preprocess a source file
+include/Texture.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/Texture.cpp.i
+.PHONY : include/Texture.cpp.i
+
+include/Texture.s: include/Texture.cpp.s
+.PHONY : include/Texture.s
+
+# target to generate assembly for a file
+include/Texture.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/Texture.cpp.s
+.PHONY : include/Texture.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -352,6 +424,15 @@ help:
 	@echo "... Point.o"
 	@echo "... Point.i"
 	@echo "... Point.s"
+	@echo "... include/GLTexture.o"
+	@echo "... include/GLTexture.i"
+	@echo "... include/GLTexture.s"
+	@echo "... include/Model_3DS.o"
+	@echo "... include/Model_3DS.i"
+	@echo "... include/Model_3DS.s"
+	@echo "... include/Texture.o"
+	@echo "... include/Texture.i"
+	@echo "... include/Texture.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

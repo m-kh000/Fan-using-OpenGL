@@ -32,7 +32,7 @@ void Light::setLightPos(Point p){
 
 void Light::drawLightSource(){
     Cuboid c = Cuboid(0.1,0.1,0.1,Point(pos[0],pos[1],pos[2]));
-    c.draw();
+    // c.draw(0);
 }
 
 void Light::semiGlossyMatInit()

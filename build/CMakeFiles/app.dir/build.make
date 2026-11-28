@@ -167,6 +167,48 @@ CMakeFiles/app.dir/Fan.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/Fan.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.cpp" -o CMakeFiles/app.dir/Fan.cpp.s
 
+CMakeFiles/app.dir/include/GLTexture.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/include/GLTexture.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/include/GLTexture.cpp
+CMakeFiles/app.dir/include/GLTexture.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/app.dir/include/GLTexture.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/include/GLTexture.cpp.o -MF CMakeFiles/app.dir/include/GLTexture.cpp.o.d -o CMakeFiles/app.dir/include/GLTexture.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/GLTexture.cpp"
+
+CMakeFiles/app.dir/include/GLTexture.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/include/GLTexture.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/GLTexture.cpp" > CMakeFiles/app.dir/include/GLTexture.cpp.i
+
+CMakeFiles/app.dir/include/GLTexture.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/include/GLTexture.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/GLTexture.cpp" -o CMakeFiles/app.dir/include/GLTexture.cpp.s
+
+CMakeFiles/app.dir/include/Model_3DS.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/include/Model_3DS.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/include/Model_3DS.cpp
+CMakeFiles/app.dir/include/Model_3DS.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/app.dir/include/Model_3DS.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/include/Model_3DS.cpp.o -MF CMakeFiles/app.dir/include/Model_3DS.cpp.o.d -o CMakeFiles/app.dir/include/Model_3DS.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Model_3DS.cpp"
+
+CMakeFiles/app.dir/include/Model_3DS.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/include/Model_3DS.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Model_3DS.cpp" > CMakeFiles/app.dir/include/Model_3DS.cpp.i
+
+CMakeFiles/app.dir/include/Model_3DS.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/include/Model_3DS.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Model_3DS.cpp" -o CMakeFiles/app.dir/include/Model_3DS.cpp.s
+
+CMakeFiles/app.dir/include/Texture.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/include/Texture.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/include/Texture.cpp
+CMakeFiles/app.dir/include/Texture.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/app.dir/include/Texture.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/include/Texture.cpp.o -MF CMakeFiles/app.dir/include/Texture.cpp.o.d -o CMakeFiles/app.dir/include/Texture.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Texture.cpp"
+
+CMakeFiles/app.dir/include/Texture.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/include/Texture.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Texture.cpp" > CMakeFiles/app.dir/include/Texture.cpp.i
+
+CMakeFiles/app.dir/include/Texture.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/include/Texture.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Texture.cpp" -o CMakeFiles/app.dir/include/Texture.cpp.s
+
 # Object files for target app
 app_OBJECTS = \
 "CMakeFiles/app.dir/main.cpp.o" \
@@ -175,7 +217,10 @@ app_OBJECTS = \
 "CMakeFiles/app.dir/Color.cpp.o" \
 "CMakeFiles/app.dir/Light.cpp.o" \
 "CMakeFiles/app.dir/Helper.cpp.o" \
-"CMakeFiles/app.dir/Fan.cpp.o"
+"CMakeFiles/app.dir/Fan.cpp.o" \
+"CMakeFiles/app.dir/include/GLTexture.cpp.o" \
+"CMakeFiles/app.dir/include/Model_3DS.cpp.o" \
+"CMakeFiles/app.dir/include/Texture.cpp.o"
 
 # External object files for target app
 app_EXTERNAL_OBJECTS =
@@ -187,6 +232,9 @@ bin/app: CMakeFiles/app.dir/Color.cpp.o
 bin/app: CMakeFiles/app.dir/Light.cpp.o
 bin/app: CMakeFiles/app.dir/Helper.cpp.o
 bin/app: CMakeFiles/app.dir/Fan.cpp.o
+bin/app: CMakeFiles/app.dir/include/GLTexture.cpp.o
+bin/app: CMakeFiles/app.dir/include/Model_3DS.cpp.o
+bin/app: CMakeFiles/app.dir/include/Texture.cpp.o
 bin/app: CMakeFiles/app.dir/build.make
 bin/app: _deps/glfw-build/src/libglfw3.a
 bin/app: /usr/lib/x86_64-linux-gnu/libGLU.so
@@ -195,7 +243,7 @@ bin/app: /usr/lib/x86_64-linux-gnu/libm.so
 bin/app: /usr/lib/x86_64-linux-gnu/libGLX.so
 bin/app: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 bin/app: CMakeFiles/app.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable bin/app"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable bin/app"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/app.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

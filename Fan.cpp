@@ -3,19 +3,20 @@
 #include "Cuboid.h"
 #include "Light.h"
 #include <vector>
+#include "include/Texture.h"
 
 
-Fan::Fan() : pivotFront(Point(0, 0, -1)), depthOfPetal(0.05), numOfPetals(12), openningAngle(140), maxOpenning(140), center(Point(0, 1, -1)), petalLength(10), petalWidth(0.3), fabricCutRadius(4), petalsColor(Color(0.6f, 0.5, 0.3)), fabricColor(Color(1.0f, 0.8, 0.7)), pivotColor(Color(0.4f, 0.3, 0.2)), handleColor(Color(0.6f, 0.5, 0.3)) {}
+Fan::Fan() : pivotFront(Point(0, 0, -1)), depthOfPetal(0.05), numOfPetals(12), openningAngle(140), maxOpenning(140), center(Point(0, 1, -1)), petalLength(10), petalWidth(0.3), fabricCutRadius(4), petalsColor(Color(0.6f, 0.5, 0.3)), fabricColor(Color(1.0f, 0.8, 0.7)), pivotColor(Color(0.4f, 0.3, 0.2)), handleColor(Color(0.6f, 0.5, 0.3)){}
 
-void Fan::draw(bool withHandle)
+void Fan::draw(unsigned int petalTexture,unsigned int fabricTexture, bool withHandle)
 {
     if(withHandle)
         drawHandle();
     glPushMatrix();
     drawPivot();
     glRotated(-openningAngle/2,0,0,1);
-    drawPetals();
-    drawSurface();
+    drawPetals(petalTexture);
+    drawSurface(fabricTexture);
     glPopMatrix();
 }
 
@@ -67,12 +68,12 @@ void Fan::drawPivot()
     Helper::drawCircleFacing(Point(pivotFront.x, pivotFront.y, pivotFront.z - depthOfPetal * (4 + numOfPetals)), 0.1, -1);
 }
 
-void Fan::drawPetals()
+void Fan::drawPetals(unsigned int texture)
 {
     glColor3f(petalsColor.r, petalsColor.g, petalsColor.b);
     Light::semiGlossyMatInit();
     Cuboid petal = Cuboid(petalWidth, petalLength, depthOfPetal, Point(pivotFront.x, pivotFront.y + 4, pivotFront.z - 2.5*depthOfPetal));
-    petal.draw();
+    petal.draw(texture);
     glPushMatrix();
     float maxBetweenTwoPetals = maxOpenning / (numOfPetals - 1);
     float openedTilNow = 0, remaining = maxBetweenTwoPetals;
@@ -90,13 +91,13 @@ void Fan::drawPetals()
         }
         glTranslated(0, 0, -depthOfPetal);
         glRotated(remaining, 0, 0, 1);
-        petal.draw();
+        petal.draw(texture);
     }
 
     glPopMatrix();
 }
 
-void Fan::drawSurface()
+void Fan::drawSurface(unsigned int texture)
 {
     glColor4f(fabricColor.r, fabricColor.g, fabricColor.b, 0.5);
     Light::matteMatInit();

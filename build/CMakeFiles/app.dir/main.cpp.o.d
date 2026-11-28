@@ -187,4 +187,5 @@ CMakeFiles/app.dir/main.cpp.o: \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
- /usr/include/c++/13/bits/vector.tcc
+ /usr/include/c++/13/bits/vector.tcc \
+ /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/include/Texture.h

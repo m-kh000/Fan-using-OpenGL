@@ -26,4 +26,5 @@ public:
     Point getMidRightFacingVer(float ratio);
 
     void draw() const;
+    void draw(unsigned int woodTexture) const;
 };

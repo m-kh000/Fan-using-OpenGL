@@ -2,6 +2,7 @@
 #include "Cuboid.h"
 #include "Light.h"
 #include "Fan.h"
+#include "include/Texture.h"
 
 Fan fan = Fan();
 
@@ -80,6 +81,8 @@ int main()
 
     Light::setLightPos(5,5,1);
     Light::lightInit();
+    unsigned int x =  LoadTexture("assets/textures/wood 5.jpg");
+    unsigned int x2 =  LoadTexture("assets/textures/lot marble.jpg");
 
     while (!glfwWindowShouldClose(window))
     {
@@ -126,7 +129,7 @@ int main()
         }
         
         fan.setOpenning(openning);
-        fan.draw(withHandle);
+        fan.draw(x,x2,withHandle);
 
         glPopMatrix();
         glfwSwapBuffers(window);

@@ -27,6 +27,9 @@ add_executable(app
     Light.cpp
     Helper.cpp
     Fan.cpp
+    include/GLTexture.cpp
+    include/Model_3DS.cpp
+    include/Texture.cpp
 )
 
 target_link_libraries(app PRIVATE glfw OpenGL::GL OpenGL::GLU)

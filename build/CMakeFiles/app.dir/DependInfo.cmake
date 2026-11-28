@@ -14,6 +14,9 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Helper.cpp" "CMakeFiles/app.dir/Helper.cpp.o" "gcc" "CMakeFiles/app.dir/Helper.cpp.o.d"
   "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Light.cpp" "CMakeFiles/app.dir/Light.cpp.o" "gcc" "CMakeFiles/app.dir/Light.cpp.o.d"
   "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Point.cpp" "CMakeFiles/app.dir/Point.cpp.o" "gcc" "CMakeFiles/app.dir/Point.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/GLTexture.cpp" "CMakeFiles/app.dir/include/GLTexture.cpp.o" "gcc" "CMakeFiles/app.dir/include/GLTexture.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Model_3DS.cpp" "CMakeFiles/app.dir/include/Model_3DS.cpp.o" "gcc" "CMakeFiles/app.dir/include/Model_3DS.cpp.o.d"
+  "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/include/Texture.cpp" "CMakeFiles/app.dir/include/Texture.cpp.o" "gcc" "CMakeFiles/app.dir/include/Texture.cpp.o.d"
   "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/main.cpp" "CMakeFiles/app.dir/main.cpp.o" "gcc" "CMakeFiles/app.dir/main.cpp.o.d"
   )
 
