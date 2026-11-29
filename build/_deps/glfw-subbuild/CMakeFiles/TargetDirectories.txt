@@ -1,3 +1,0 @@
-/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate.dir
-/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/edit_cache.dir
-/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/_deps/glfw-subbuild/CMakeFiles/rebuild_cache.dir

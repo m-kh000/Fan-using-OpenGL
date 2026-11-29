@@ -1,68 +1,98 @@
-## Requirements
+# Build Instructions
 
-- C++17-compatible compiler
-- CMake 3.16 or newer
-- OpenGL and GLU development libraries
-- Internet access on the first CMake configure, to download GLFW through CMake FetchContent
+## 1. Requirements
 
-### Linux
-On Ubuntu or Debian Linux, install the compiler, CMake, and OpenGL development libraries with:
+Before building the project, make sure the following tools and libraries are available:
+
+- A C++ compiler with **C++17 support**.
+- **CMake 3.16 or newer**.
+- **OpenGL and GLU development libraries**.
+- An internet connection during the first CMake configuration, as GLFW is downloaded automatically using CMake FetchContent.
+
+### Linux (Ubuntu / Debian)
+
+Install the required compiler, build tools, CMake, and OpenGL development libraries using:
 
 ```bash
 sudo apt update
 sudo apt install build-essential cmake libgl1-mesa-dev libglu1-mesa-dev \
-	libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev \
-	libwayland-dev libxkbcommon-dev
+    libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev \
+    libwayland-dev libxkbcommon-dev
 ```
 
 ### Windows
 
-Install:
+Install the following:
 
-- Visual Studio 2022 with the **Desktop development with C++** workload and a Windows SDK
-- CMake 3.16 or newer
-- Internet access on the first configure so CMake can download GLFW
+- **Visual Studio 2022** with the *Desktop development with C++* workload.
+- A compatible Windows SDK (included with the Visual Studio workload).
+- **CMake 3.16 or newer**.
+- An internet connection during the first CMake configuration to download GLFW.
 
-## Build and Run
+## 2. Build and Run
+
+Run the commands below from the project's root directory (the directory containing `CMakeLists.txt`).
 
 ### Windows
 
-Open PowerShell in the repository root and run:
+Open PowerShell in the project root and execute:
+
+**Step 1: Configure the project**
 
 ```powershell
-# Configure the project
 cmake -S . -B build
-
-# Compile the application
-cmake --build build --config Release
-
-# Launch the application
-.\build\bin\app.exe
 ```
 
-### Linux
+**Step 2: Build the application**
 
-Run these commands from root:
+```powershell
+cmake --build build --config Release
+```
+
+**Step 3: Run the application**
+
+```powershell
+.\build\bin\Release\app.exe
+```
+
+> If the executable is generated directly inside `build\bin` instead, run `.\build\bin\app.exe`.
+
+### Linux (Ubuntu / Debian)
+
+**Step 1: Configure the project**
 
 ```bash
-# Remove existing build artifacts for a clean build (optional)
-rm -rf build
-
-# Configure the project
 cmake -S . -B build
+```
 
-# Compile the application
+**Step 2: Build the application**
+
+```bash
 cmake --build build -j"$(nproc)"
+```
 
-# Launch the application
+**Step 3: Run the application**
+
+```bash
 ./build/bin/app
 ```
 
-## Project Layout
+> To perform a clean build, remove the existing build directory before configuring the project:
+
+```bash
+rm -rf build
+```
+
+## 3. Project Structure
+
+The project contains the following main directories and files:
 
 ```text
-assets/       Textures and other project assets
-include/      Texture, image-loading, and model support code
-src/          Application and project class source/header files
-CMakeLists.txt
+project-root/
+│
+├── assets/          # Textures, 3D models, and other resources
+├── include/         # Header files and supporting declarations
+├── src/             # Application source and implementation files
+├── CMakeLists.txt   # CMake build configuration
+└── README.md        # Project instructions
 ```
