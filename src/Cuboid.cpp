@@ -2,7 +2,7 @@
 #include "gfx.h"
 #include "Cuboid.h"
 #include "Point.h"
-#include "include/Texture.h"
+#include "../include/Texture.h"
 
 Cuboid::Cuboid()
     : center(Point(0, 0, 0.5)), rotZ(0), width(2), height(2), depth(2) {}

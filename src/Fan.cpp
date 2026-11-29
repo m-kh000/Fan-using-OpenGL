@@ -3,10 +3,10 @@
 #include "Cuboid.h"
 #include "Light.h"
 #include <vector>
-#include "include/Texture.h"
+#include "../include/Texture.h"
 
 
-Fan::Fan() : pivotFront(Point(0, 0, -1)), depthOfPetal(0.05), numOfPetals(12), openningAngle(140), maxOpenning(140), center(Point(0, 1, -1)), petalLength(10), petalWidth(0.3), fabricCutRadius(4), petalsColor(Color(0.7f, 0.6, 0.4)), fabricColor(Color(0.6f, 0.5, 0.3)), pivotColor(Color(0.4f, 0.3, 0.2)), handleColor(Color(0.6f, 0.5, 0.3)){}
+Fan::Fan() : pivotFront(Point(0, 0, 0)), depthOfPetal(0.05), numOfPetals(12), openningAngle(140), maxOpenning(140), center(Point(0, 1, -1)), petalLength(10), petalWidth(0.3), fabricCutRadius(4), petalsColor(Color(0.7f, 0.6, 0.4)), fabricColor(Color(0.55f, 0.55, 0.6)), pivotColor(Color(0.4f, 0.3, 0.2)), handleColor(Color(0.6f, 0.5, 0.3)){}
 
 void Fan::draw(unsigned int petalTexture,unsigned int fabricTexture, bool withHandle)
 {
@@ -85,9 +85,9 @@ void Fan::drawPivot()
 void Fan::drawPetals(unsigned int texture)
 {
     glColor3f(petalsColor.r, petalsColor.g, petalsColor.b);
-    Light::semiGlossyMatInit();
     Cuboid petal = Cuboid(petalWidth, petalLength, depthOfPetal, Point(pivotFront.x, pivotFront.y + 4, pivotFront.z - 2.5*depthOfPetal));
     petal.draw(texture);
+    Light::semiGlossyMatInit();
     glPushMatrix();
     float maxBetweenTwoPetals = maxOpenning / (numOfPetals - 1);
     float openedTilNow = 0, remaining = maxBetweenTwoPetals;
@@ -132,21 +132,21 @@ void Fan::drawSurface(unsigned int texture)
     
     Point p = petal.getTopRightFacingVer();
     glTexCoord2d(widthCoord,1);
-    glVertex3d(p.x, p.y, p.z + 0.01);
+    glVertex3d(p.x, p.y, p.z - 0.02);
     
     Point p2 = petal.getMidRightFacingVer(fabricCutRadius / petalLength);
     glTexCoord2d(widthCoord,0);
-    glVertex3d(p2.x, p2.y, p2.z + 0.01);
+    glVertex3d(p2.x, p2.y, p2.z - 0.02);
 
     widthCoord -= fabricPetalStep;
 
     Point p3 = petal.getTopLeftFacingVer();
     glTexCoord2d(widthCoord,1);
-    glVertex3d(p3.x, p3.y, p3.z + 0.01);
+    glVertex3d(p3.x, p3.y, p3.z - 0.02);
 
     Point p4 = petal.getMidLeftFacingVer(fabricCutRadius / petalLength);
     glTexCoord2d(widthCoord,0);
-    glVertex3d(p4.x, p4.y, p4.z + 0.01);
+    glVertex3d(p4.x, p4.y, p4.z - 0.02);
 
     widthCoord -= fabricBetweenStep;
 
@@ -167,22 +167,22 @@ void Fan::drawSurface(unsigned int texture)
         
         Point p = petal.getTopRightFacingVer();
     glTexCoord2d(widthCoord,1);
-        glVertex3d(p.x, p.y, p.z + 0.01);
+        glVertex3d(p.x, p.y, p.z - 0.02);
 
         Point p2 = petal.getMidRightFacingVer(fabricCutRadius / petalLength);
     glTexCoord2d(widthCoord,0);
-        glVertex3d(p2.x, p2.y, p2.z + 0.01);
+        glVertex3d(p2.x, p2.y, p2.z - 0.02);
         glNormal3f(0, 0, 1);
 
         widthCoord -= fabricPetalStep;
 
         Point p3 = petal.getTopLeftFacingVer();
     glTexCoord2d(widthCoord,1);
-        glVertex3d(p3.x, p3.y, p3.z + 0.01);
+        glVertex3d(p3.x, p3.y, p3.z - 0.02);
 
         Point p4 = petal.getMidLeftFacingVer(fabricCutRadius / petalLength);
     glTexCoord2d(widthCoord,0);
-        glVertex3d(p4.x, p4.y, p4.z + 0.01);
+        glVertex3d(p4.x, p4.y, p4.z - 0.02);
 
         widthCoord -= fabricBetweenStep;
     }

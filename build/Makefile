@@ -155,150 +155,6 @@ update_mappings/fast:
 	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build
 .PHONY : update_mappings/fast
 
-Color.o: Color.cpp.o
-.PHONY : Color.o
-
-# target to build an object file
-Color.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Color.cpp.o
-.PHONY : Color.cpp.o
-
-Color.i: Color.cpp.i
-.PHONY : Color.i
-
-# target to preprocess a source file
-Color.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Color.cpp.i
-.PHONY : Color.cpp.i
-
-Color.s: Color.cpp.s
-.PHONY : Color.s
-
-# target to generate assembly for a file
-Color.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Color.cpp.s
-.PHONY : Color.cpp.s
-
-Cuboid.o: Cuboid.cpp.o
-.PHONY : Cuboid.o
-
-# target to build an object file
-Cuboid.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Cuboid.cpp.o
-.PHONY : Cuboid.cpp.o
-
-Cuboid.i: Cuboid.cpp.i
-.PHONY : Cuboid.i
-
-# target to preprocess a source file
-Cuboid.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Cuboid.cpp.i
-.PHONY : Cuboid.cpp.i
-
-Cuboid.s: Cuboid.cpp.s
-.PHONY : Cuboid.s
-
-# target to generate assembly for a file
-Cuboid.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Cuboid.cpp.s
-.PHONY : Cuboid.cpp.s
-
-Fan.o: Fan.cpp.o
-.PHONY : Fan.o
-
-# target to build an object file
-Fan.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Fan.cpp.o
-.PHONY : Fan.cpp.o
-
-Fan.i: Fan.cpp.i
-.PHONY : Fan.i
-
-# target to preprocess a source file
-Fan.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Fan.cpp.i
-.PHONY : Fan.cpp.i
-
-Fan.s: Fan.cpp.s
-.PHONY : Fan.s
-
-# target to generate assembly for a file
-Fan.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Fan.cpp.s
-.PHONY : Fan.cpp.s
-
-Helper.o: Helper.cpp.o
-.PHONY : Helper.o
-
-# target to build an object file
-Helper.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Helper.cpp.o
-.PHONY : Helper.cpp.o
-
-Helper.i: Helper.cpp.i
-.PHONY : Helper.i
-
-# target to preprocess a source file
-Helper.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Helper.cpp.i
-.PHONY : Helper.cpp.i
-
-Helper.s: Helper.cpp.s
-.PHONY : Helper.s
-
-# target to generate assembly for a file
-Helper.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Helper.cpp.s
-.PHONY : Helper.cpp.s
-
-Light.o: Light.cpp.o
-.PHONY : Light.o
-
-# target to build an object file
-Light.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Light.cpp.o
-.PHONY : Light.cpp.o
-
-Light.i: Light.cpp.i
-.PHONY : Light.i
-
-# target to preprocess a source file
-Light.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Light.cpp.i
-.PHONY : Light.cpp.i
-
-Light.s: Light.cpp.s
-.PHONY : Light.s
-
-# target to generate assembly for a file
-Light.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Light.cpp.s
-.PHONY : Light.cpp.s
-
-Point.o: Point.cpp.o
-.PHONY : Point.o
-
-# target to build an object file
-Point.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Point.cpp.o
-.PHONY : Point.cpp.o
-
-Point.i: Point.cpp.i
-.PHONY : Point.i
-
-# target to preprocess a source file
-Point.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Point.cpp.i
-.PHONY : Point.cpp.i
-
-Point.s: Point.cpp.s
-.PHONY : Point.s
-
-# target to generate assembly for a file
-Point.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/Point.cpp.s
-.PHONY : Point.cpp.s
-
 include/GLTexture.o: include/GLTexture.cpp.o
 .PHONY : include/GLTexture.o
 
@@ -371,29 +227,173 @@ include/Texture.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/include/Texture.cpp.s
 .PHONY : include/Texture.cpp.s
 
-main.o: main.cpp.o
-.PHONY : main.o
+src/Color.o: src/Color.cpp.o
+.PHONY : src/Color.o
 
 # target to build an object file
-main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/main.cpp.o
-.PHONY : main.cpp.o
+src/Color.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Color.cpp.o
+.PHONY : src/Color.cpp.o
 
-main.i: main.cpp.i
-.PHONY : main.i
+src/Color.i: src/Color.cpp.i
+.PHONY : src/Color.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/main.cpp.i
-.PHONY : main.cpp.i
+src/Color.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Color.cpp.i
+.PHONY : src/Color.cpp.i
 
-main.s: main.cpp.s
-.PHONY : main.s
+src/Color.s: src/Color.cpp.s
+.PHONY : src/Color.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/main.cpp.s
-.PHONY : main.cpp.s
+src/Color.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Color.cpp.s
+.PHONY : src/Color.cpp.s
+
+src/Cuboid.o: src/Cuboid.cpp.o
+.PHONY : src/Cuboid.o
+
+# target to build an object file
+src/Cuboid.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Cuboid.cpp.o
+.PHONY : src/Cuboid.cpp.o
+
+src/Cuboid.i: src/Cuboid.cpp.i
+.PHONY : src/Cuboid.i
+
+# target to preprocess a source file
+src/Cuboid.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Cuboid.cpp.i
+.PHONY : src/Cuboid.cpp.i
+
+src/Cuboid.s: src/Cuboid.cpp.s
+.PHONY : src/Cuboid.s
+
+# target to generate assembly for a file
+src/Cuboid.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Cuboid.cpp.s
+.PHONY : src/Cuboid.cpp.s
+
+src/Fan.o: src/Fan.cpp.o
+.PHONY : src/Fan.o
+
+# target to build an object file
+src/Fan.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Fan.cpp.o
+.PHONY : src/Fan.cpp.o
+
+src/Fan.i: src/Fan.cpp.i
+.PHONY : src/Fan.i
+
+# target to preprocess a source file
+src/Fan.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Fan.cpp.i
+.PHONY : src/Fan.cpp.i
+
+src/Fan.s: src/Fan.cpp.s
+.PHONY : src/Fan.s
+
+# target to generate assembly for a file
+src/Fan.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Fan.cpp.s
+.PHONY : src/Fan.cpp.s
+
+src/Helper.o: src/Helper.cpp.o
+.PHONY : src/Helper.o
+
+# target to build an object file
+src/Helper.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Helper.cpp.o
+.PHONY : src/Helper.cpp.o
+
+src/Helper.i: src/Helper.cpp.i
+.PHONY : src/Helper.i
+
+# target to preprocess a source file
+src/Helper.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Helper.cpp.i
+.PHONY : src/Helper.cpp.i
+
+src/Helper.s: src/Helper.cpp.s
+.PHONY : src/Helper.s
+
+# target to generate assembly for a file
+src/Helper.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Helper.cpp.s
+.PHONY : src/Helper.cpp.s
+
+src/Light.o: src/Light.cpp.o
+.PHONY : src/Light.o
+
+# target to build an object file
+src/Light.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Light.cpp.o
+.PHONY : src/Light.cpp.o
+
+src/Light.i: src/Light.cpp.i
+.PHONY : src/Light.i
+
+# target to preprocess a source file
+src/Light.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Light.cpp.i
+.PHONY : src/Light.cpp.i
+
+src/Light.s: src/Light.cpp.s
+.PHONY : src/Light.s
+
+# target to generate assembly for a file
+src/Light.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Light.cpp.s
+.PHONY : src/Light.cpp.s
+
+src/Point.o: src/Point.cpp.o
+.PHONY : src/Point.o
+
+# target to build an object file
+src/Point.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Point.cpp.o
+.PHONY : src/Point.cpp.o
+
+src/Point.i: src/Point.cpp.i
+.PHONY : src/Point.i
+
+# target to preprocess a source file
+src/Point.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Point.cpp.i
+.PHONY : src/Point.cpp.i
+
+src/Point.s: src/Point.cpp.s
+.PHONY : src/Point.s
+
+# target to generate assembly for a file
+src/Point.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Point.cpp.s
+.PHONY : src/Point.cpp.s
+
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
+
+# target to build an object file
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
+
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
 
 # Help Target
 help:
@@ -406,24 +406,6 @@ help:
 	@echo "... update_mappings"
 	@echo "... app"
 	@echo "... glfw"
-	@echo "... Color.o"
-	@echo "... Color.i"
-	@echo "... Color.s"
-	@echo "... Cuboid.o"
-	@echo "... Cuboid.i"
-	@echo "... Cuboid.s"
-	@echo "... Fan.o"
-	@echo "... Fan.i"
-	@echo "... Fan.s"
-	@echo "... Helper.o"
-	@echo "... Helper.i"
-	@echo "... Helper.s"
-	@echo "... Light.o"
-	@echo "... Light.i"
-	@echo "... Light.s"
-	@echo "... Point.o"
-	@echo "... Point.i"
-	@echo "... Point.s"
 	@echo "... include/GLTexture.o"
 	@echo "... include/GLTexture.i"
 	@echo "... include/GLTexture.s"
@@ -433,9 +415,27 @@ help:
 	@echo "... include/Texture.o"
 	@echo "... include/Texture.i"
 	@echo "... include/Texture.s"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
+	@echo "... src/Color.o"
+	@echo "... src/Color.i"
+	@echo "... src/Color.s"
+	@echo "... src/Cuboid.o"
+	@echo "... src/Cuboid.i"
+	@echo "... src/Cuboid.s"
+	@echo "... src/Fan.o"
+	@echo "... src/Fan.i"
+	@echo "... src/Fan.s"
+	@echo "... src/Helper.o"
+	@echo "... src/Helper.i"
+	@echo "... src/Helper.s"
+	@echo "... src/Light.o"
+	@echo "... src/Light.i"
+	@echo "... src/Light.s"
+	@echo "... src/Point.o"
+	@echo "... src/Point.i"
+	@echo "... src/Point.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 .PHONY : help
 
 

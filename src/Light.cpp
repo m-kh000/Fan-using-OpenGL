@@ -5,8 +5,8 @@ GLfloat Light::pos[4] = {0, 0, 0, 1};
 
 void Light::lightInit()
 {
-    static const GLfloat lightAmb[]  = {0.2, 0.2, 0.2, 1};
-    static const GLfloat lightDiff[] = {0.8, 0.8, 0.8, 1};
+    static const GLfloat lightAmb[]  = {0.1, 0.1, 0.1, 1};
+    static const GLfloat lightDiff[] = {0.9, 0.9, 0.9, 1};
     static const GLfloat lightSpec[] = {0.3, 0.3, 0.3, 1};
 
     glEnable(GL_LIGHTING);
@@ -38,9 +38,9 @@ void Light::drawLightSource(){
 void Light::semiGlossyMatInit()
 {
     static const GLfloat matAmb[]  = {0.18f, 0.08f, 0.03f, 1};
-    static const GLfloat matDiff[] = {0.8, 0.5, 0.7, 1};
-    static const GLfloat matSpec[] = {0.3, 0.3, 0.2, 1};
-    static const GLfloat matShn[]  = {45};
+    static const GLfloat matDiff[] = {0.8, 0.6, 0.7, 1};
+    static const GLfloat matSpec[] = {0.5, 0.5, 0.5, 1};
+    static const GLfloat matShn[]  = {100};
 
     glEnable(GL_COLOR_MATERIAL);
     glColorMaterial(GL_FRONT_AND_BACK, GL_AMBIENT_AND_DIFFUSE);
@@ -53,10 +53,10 @@ void Light::semiGlossyMatInit()
 
 void Light::matteMatInit()
 {
-    static const GLfloat matAmb[]  = {0.2, 0.2, 0.2, 1};
-    static const GLfloat matDiff[] = {0.5, 0.5, 0.5, 1};
-    static const GLfloat matSpec[] = {0.3, 0.3, 0.3, 1};
-    static const GLfloat matShn[]  = {5};
+    static const GLfloat matAmb[]  = {0.1, 0.1, 0.1, 1};
+    static const GLfloat matDiff[] = {0.6, 0.6, 0.6, 1};
+    static const GLfloat matSpec[] = {0.2, 0.2, 0.2, 1};
+    static const GLfloat matShn[]  = {15};
 
     glEnable(GL_COLOR_MATERIAL);
     glColorMaterial(GL_FRONT_AND_BACK, GL_AMBIENT_AND_DIFFUSE);

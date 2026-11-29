@@ -69,103 +69,103 @@ include CMakeFiles/app.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/app.dir/flags.make
 
-CMakeFiles/app.dir/main.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/main.cpp
-CMakeFiles/app.dir/main.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/app.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/main.cpp.o -MF CMakeFiles/app.dir/main.cpp.o.d -o CMakeFiles/app.dir/main.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/main.cpp"
+CMakeFiles/app.dir/src/main.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/main.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/src/main.cpp
+CMakeFiles/app.dir/src/main.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/app.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/main.cpp.o -MF CMakeFiles/app.dir/src/main.cpp.o.d -o CMakeFiles/app.dir/src/main.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/main.cpp"
 
-CMakeFiles/app.dir/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/main.cpp" > CMakeFiles/app.dir/main.cpp.i
+CMakeFiles/app.dir/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/main.cpp" > CMakeFiles/app.dir/src/main.cpp.i
 
-CMakeFiles/app.dir/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/main.cpp" -o CMakeFiles/app.dir/main.cpp.s
+CMakeFiles/app.dir/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/main.cpp" -o CMakeFiles/app.dir/src/main.cpp.s
 
-CMakeFiles/app.dir/Cuboid.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/Cuboid.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Cuboid.cpp
-CMakeFiles/app.dir/Cuboid.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/app.dir/Cuboid.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/Cuboid.cpp.o -MF CMakeFiles/app.dir/Cuboid.cpp.o.d -o CMakeFiles/app.dir/Cuboid.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Cuboid.cpp"
+CMakeFiles/app.dir/src/Cuboid.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/Cuboid.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/src/Cuboid.cpp
+CMakeFiles/app.dir/src/Cuboid.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/app.dir/src/Cuboid.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Cuboid.cpp.o -MF CMakeFiles/app.dir/src/Cuboid.cpp.o.d -o CMakeFiles/app.dir/src/Cuboid.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Cuboid.cpp"
 
-CMakeFiles/app.dir/Cuboid.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/Cuboid.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Cuboid.cpp" > CMakeFiles/app.dir/Cuboid.cpp.i
+CMakeFiles/app.dir/src/Cuboid.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Cuboid.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Cuboid.cpp" > CMakeFiles/app.dir/src/Cuboid.cpp.i
 
-CMakeFiles/app.dir/Cuboid.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/Cuboid.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Cuboid.cpp" -o CMakeFiles/app.dir/Cuboid.cpp.s
+CMakeFiles/app.dir/src/Cuboid.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Cuboid.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Cuboid.cpp" -o CMakeFiles/app.dir/src/Cuboid.cpp.s
 
-CMakeFiles/app.dir/Point.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/Point.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Point.cpp
-CMakeFiles/app.dir/Point.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/app.dir/Point.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/Point.cpp.o -MF CMakeFiles/app.dir/Point.cpp.o.d -o CMakeFiles/app.dir/Point.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Point.cpp"
+CMakeFiles/app.dir/src/Point.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/Point.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/src/Point.cpp
+CMakeFiles/app.dir/src/Point.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/app.dir/src/Point.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Point.cpp.o -MF CMakeFiles/app.dir/src/Point.cpp.o.d -o CMakeFiles/app.dir/src/Point.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Point.cpp"
 
-CMakeFiles/app.dir/Point.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/Point.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Point.cpp" > CMakeFiles/app.dir/Point.cpp.i
+CMakeFiles/app.dir/src/Point.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Point.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Point.cpp" > CMakeFiles/app.dir/src/Point.cpp.i
 
-CMakeFiles/app.dir/Point.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/Point.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Point.cpp" -o CMakeFiles/app.dir/Point.cpp.s
+CMakeFiles/app.dir/src/Point.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Point.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Point.cpp" -o CMakeFiles/app.dir/src/Point.cpp.s
 
-CMakeFiles/app.dir/Color.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/Color.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Color.cpp
-CMakeFiles/app.dir/Color.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/app.dir/Color.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/Color.cpp.o -MF CMakeFiles/app.dir/Color.cpp.o.d -o CMakeFiles/app.dir/Color.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Color.cpp"
+CMakeFiles/app.dir/src/Color.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/Color.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/src/Color.cpp
+CMakeFiles/app.dir/src/Color.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/app.dir/src/Color.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Color.cpp.o -MF CMakeFiles/app.dir/src/Color.cpp.o.d -o CMakeFiles/app.dir/src/Color.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Color.cpp"
 
-CMakeFiles/app.dir/Color.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/Color.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Color.cpp" > CMakeFiles/app.dir/Color.cpp.i
+CMakeFiles/app.dir/src/Color.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Color.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Color.cpp" > CMakeFiles/app.dir/src/Color.cpp.i
 
-CMakeFiles/app.dir/Color.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/Color.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Color.cpp" -o CMakeFiles/app.dir/Color.cpp.s
+CMakeFiles/app.dir/src/Color.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Color.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Color.cpp" -o CMakeFiles/app.dir/src/Color.cpp.s
 
-CMakeFiles/app.dir/Light.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/Light.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Light.cpp
-CMakeFiles/app.dir/Light.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/app.dir/Light.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/Light.cpp.o -MF CMakeFiles/app.dir/Light.cpp.o.d -o CMakeFiles/app.dir/Light.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Light.cpp"
+CMakeFiles/app.dir/src/Light.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/Light.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/src/Light.cpp
+CMakeFiles/app.dir/src/Light.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/app.dir/src/Light.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Light.cpp.o -MF CMakeFiles/app.dir/src/Light.cpp.o.d -o CMakeFiles/app.dir/src/Light.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Light.cpp"
 
-CMakeFiles/app.dir/Light.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/Light.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Light.cpp" > CMakeFiles/app.dir/Light.cpp.i
+CMakeFiles/app.dir/src/Light.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Light.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Light.cpp" > CMakeFiles/app.dir/src/Light.cpp.i
 
-CMakeFiles/app.dir/Light.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/Light.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Light.cpp" -o CMakeFiles/app.dir/Light.cpp.s
+CMakeFiles/app.dir/src/Light.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Light.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Light.cpp" -o CMakeFiles/app.dir/src/Light.cpp.s
 
-CMakeFiles/app.dir/Helper.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/Helper.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Helper.cpp
-CMakeFiles/app.dir/Helper.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/app.dir/Helper.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/Helper.cpp.o -MF CMakeFiles/app.dir/Helper.cpp.o.d -o CMakeFiles/app.dir/Helper.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Helper.cpp"
+CMakeFiles/app.dir/src/Helper.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/Helper.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/src/Helper.cpp
+CMakeFiles/app.dir/src/Helper.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/app.dir/src/Helper.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Helper.cpp.o -MF CMakeFiles/app.dir/src/Helper.cpp.o.d -o CMakeFiles/app.dir/src/Helper.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Helper.cpp"
 
-CMakeFiles/app.dir/Helper.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/Helper.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Helper.cpp" > CMakeFiles/app.dir/Helper.cpp.i
+CMakeFiles/app.dir/src/Helper.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Helper.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Helper.cpp" > CMakeFiles/app.dir/src/Helper.cpp.i
 
-CMakeFiles/app.dir/Helper.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/Helper.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Helper.cpp" -o CMakeFiles/app.dir/Helper.cpp.s
+CMakeFiles/app.dir/src/Helper.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Helper.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Helper.cpp" -o CMakeFiles/app.dir/src/Helper.cpp.s
 
-CMakeFiles/app.dir/Fan.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/Fan.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/Fan.cpp
-CMakeFiles/app.dir/Fan.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/app.dir/Fan.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/Fan.cpp.o -MF CMakeFiles/app.dir/Fan.cpp.o.d -o CMakeFiles/app.dir/Fan.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.cpp"
+CMakeFiles/app.dir/src/Fan.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/Fan.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/src/Fan.cpp
+CMakeFiles/app.dir/src/Fan.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/app.dir/src/Fan.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Fan.cpp.o -MF CMakeFiles/app.dir/src/Fan.cpp.o.d -o CMakeFiles/app.dir/src/Fan.cpp.o -c "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Fan.cpp"
 
-CMakeFiles/app.dir/Fan.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/Fan.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.cpp" > CMakeFiles/app.dir/Fan.cpp.i
+CMakeFiles/app.dir/src/Fan.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Fan.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Fan.cpp" > CMakeFiles/app.dir/src/Fan.cpp.i
 
-CMakeFiles/app.dir/Fan.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/Fan.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/Fan.cpp" -o CMakeFiles/app.dir/Fan.cpp.s
+CMakeFiles/app.dir/src/Fan.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Fan.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/mnt/0DDE154F0DDE154F/MK/College/computer graphics HW/src/Fan.cpp" -o CMakeFiles/app.dir/src/Fan.cpp.s
 
 CMakeFiles/app.dir/include/GLTexture.cpp.o: CMakeFiles/app.dir/flags.make
 CMakeFiles/app.dir/include/GLTexture.cpp.o: /mnt/0DDE154F0DDE154F/MK/College/computer\ graphics\ HW/include/GLTexture.cpp
@@ -211,13 +211,13 @@ CMakeFiles/app.dir/include/Texture.cpp.s: cmake_force
 
 # Object files for target app
 app_OBJECTS = \
-"CMakeFiles/app.dir/main.cpp.o" \
-"CMakeFiles/app.dir/Cuboid.cpp.o" \
-"CMakeFiles/app.dir/Point.cpp.o" \
-"CMakeFiles/app.dir/Color.cpp.o" \
-"CMakeFiles/app.dir/Light.cpp.o" \
-"CMakeFiles/app.dir/Helper.cpp.o" \
-"CMakeFiles/app.dir/Fan.cpp.o" \
+"CMakeFiles/app.dir/src/main.cpp.o" \
+"CMakeFiles/app.dir/src/Cuboid.cpp.o" \
+"CMakeFiles/app.dir/src/Point.cpp.o" \
+"CMakeFiles/app.dir/src/Color.cpp.o" \
+"CMakeFiles/app.dir/src/Light.cpp.o" \
+"CMakeFiles/app.dir/src/Helper.cpp.o" \
+"CMakeFiles/app.dir/src/Fan.cpp.o" \
 "CMakeFiles/app.dir/include/GLTexture.cpp.o" \
 "CMakeFiles/app.dir/include/Model_3DS.cpp.o" \
 "CMakeFiles/app.dir/include/Texture.cpp.o"
@@ -225,13 +225,13 @@ app_OBJECTS = \
 # External object files for target app
 app_EXTERNAL_OBJECTS =
 
-bin/app: CMakeFiles/app.dir/main.cpp.o
-bin/app: CMakeFiles/app.dir/Cuboid.cpp.o
-bin/app: CMakeFiles/app.dir/Point.cpp.o
-bin/app: CMakeFiles/app.dir/Color.cpp.o
-bin/app: CMakeFiles/app.dir/Light.cpp.o
-bin/app: CMakeFiles/app.dir/Helper.cpp.o
-bin/app: CMakeFiles/app.dir/Fan.cpp.o
+bin/app: CMakeFiles/app.dir/src/main.cpp.o
+bin/app: CMakeFiles/app.dir/src/Cuboid.cpp.o
+bin/app: CMakeFiles/app.dir/src/Point.cpp.o
+bin/app: CMakeFiles/app.dir/src/Color.cpp.o
+bin/app: CMakeFiles/app.dir/src/Light.cpp.o
+bin/app: CMakeFiles/app.dir/src/Helper.cpp.o
+bin/app: CMakeFiles/app.dir/src/Fan.cpp.o
 bin/app: CMakeFiles/app.dir/include/GLTexture.cpp.o
 bin/app: CMakeFiles/app.dir/include/Model_3DS.cpp.o
 bin/app: CMakeFiles/app.dir/include/Texture.cpp.o
