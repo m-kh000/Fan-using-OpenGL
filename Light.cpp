@@ -54,8 +54,8 @@ void Light::semiGlossyMatInit()
 void Light::matteMatInit()
 {
     static const GLfloat matAmb[]  = {0.2, 0.2, 0.2, 1};
-    static const GLfloat matDiff[] = {0.3, 0.3, 0.3, 1};
-    static const GLfloat matSpec[] = {0.02, 0.02, 0.02, 1};
+    static const GLfloat matDiff[] = {0.5, 0.5, 0.5, 1};
+    static const GLfloat matSpec[] = {0.3, 0.3, 0.3, 1};
     static const GLfloat matShn[]  = {5};
 
     glEnable(GL_COLOR_MATERIAL);

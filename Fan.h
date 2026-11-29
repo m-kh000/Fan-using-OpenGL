@@ -26,12 +26,10 @@ public:
 
 
 private:
-    void drawHandle();
     void drawPivot();
+    void drawHandle(unsigned int texture);
     void drawPetals(unsigned int texture);
-    void drawPetals();
     void drawSurface(unsigned int texture);
-    void drawSurface();
     void uPartDrawAt(float z, const std::vector<Point> &upperTri, const std::vector<Point> &upperhalfCir, int face);
     void lPartDrawAt(float z, const std::vector<Point> &upperhalfCir, const std::vector<Point> &upperBase, const std::vector<Point> &lowerBase, float height, int face);
     void uPartLining(float z1, float z2, const std::vector<Point>& upperTri, const std::vector<Point>& upperhalfCir);

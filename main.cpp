@@ -79,10 +79,10 @@ int main()
     glDepthFunc(GL_LESS);
 
 
-    Light::setLightPos(5,5,1);
+    Light::setLightPos(6,6,3);
     Light::lightInit();
     unsigned int x =  LoadTexture("assets/textures/wood 5.jpg");
-    unsigned int x2 =  LoadTexture("assets/textures/lot marble.jpg");
+    unsigned int x2 =  LoadTexture("assets/textures/fabric 19.jpg");
 
     while (!glfwWindowShouldClose(window))
     {
@@ -100,7 +100,7 @@ int main()
 
         glMatrixMode(GL_MODELVIEW);
         glLoadIdentity();
-        glTranslatef(0.0f, 0.0f, -10.0f);            // move the camera back
+        glTranslatef(0.0f, 0.0f, -20.0f);            // move the camera back
 
         //no traslations
         Light::drawLightSource();

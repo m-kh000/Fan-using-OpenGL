@@ -6,23 +6,34 @@
 #include "include/Texture.h"
 
 
-Fan::Fan() : pivotFront(Point(0, 0, -1)), depthOfPetal(0.05), numOfPetals(12), openningAngle(140), maxOpenning(140), center(Point(0, 1, -1)), petalLength(10), petalWidth(0.3), fabricCutRadius(4), petalsColor(Color(0.6f, 0.5, 0.3)), fabricColor(Color(1.0f, 0.8, 0.7)), pivotColor(Color(0.4f, 0.3, 0.2)), handleColor(Color(0.6f, 0.5, 0.3)){}
+Fan::Fan() : pivotFront(Point(0, 0, -1)), depthOfPetal(0.05), numOfPetals(12), openningAngle(140), maxOpenning(140), center(Point(0, 1, -1)), petalLength(10), petalWidth(0.3), fabricCutRadius(4), petalsColor(Color(0.7f, 0.6, 0.4)), fabricColor(Color(0.6f, 0.5, 0.3)), pivotColor(Color(0.4f, 0.3, 0.2)), handleColor(Color(0.6f, 0.5, 0.3)){}
 
 void Fan::draw(unsigned int petalTexture,unsigned int fabricTexture, bool withHandle)
 {
-    if(withHandle)
-        drawHandle();
-    glPushMatrix();
     drawPivot();
+    if(withHandle)
+        drawHandle(petalTexture);
+    glPushMatrix();
     glRotated(-openningAngle/2,0,0,1);
     drawPetals(petalTexture);
     drawSurface(fabricTexture);
     glPopMatrix();
 }
 
-void Fan::drawHandle()
+void Fan::drawHandle(unsigned int texture)
 {
+    Light::semiGlossyMatInit();
     glColor3f(handleColor.r,handleColor.g,handleColor.b);
+    glEnable(GL_TEXTURE_2D);
+    glBindTexture(GL_TEXTURE_2D, texture);
+    glEnable(GL_TEXTURE_GEN_S);
+    glEnable(GL_TEXTURE_GEN_T);
+    glTexGeni(GL_S, GL_TEXTURE_GEN_MODE, GL_OBJECT_LINEAR);
+    glTexGeni(GL_T, GL_TEXTURE_GEN_MODE, GL_OBJECT_LINEAR);
+    const GLfloat texturePlaneS[] = {0.5f, 0.0f, 0.0f, 0.5f};
+    const GLfloat texturePlaneT[] = {0.0f, 0.2f, 0.0f, 1.4f};
+    glTexGenfv(GL_S, GL_OBJECT_PLANE, texturePlaneS);
+    glTexGenfv(GL_T, GL_OBJECT_PLANE, texturePlaneT);
     float r = 0.8, upperBaseAngle = M_PI/8, height = +r+6;
     std::vector<Point> upperTri = {Point(-r,0,0),Point(-0.1,0.6,0),Point(0.1,0.6,0),Point(r,0,0)};
     std::vector<Point> upperhalfCir;
@@ -56,6 +67,9 @@ void Fan::drawHandle()
     lPartLining(-depthOfPetal,-(3+numOfPetals)*depthOfPetal, upperhalfCir, upperBase, lowerBase, height);
 
     glPopMatrix();
+    glDisable(GL_TEXTURE_GEN_S);
+    glDisable(GL_TEXTURE_GEN_T);
+    glDisable(GL_TEXTURE_2D);
 }
 
 void Fan::drawPivot()
@@ -98,24 +112,43 @@ void Fan::drawPetals(unsigned int texture)
 }
 
 void Fan::drawSurface(unsigned int texture)
-{
+{    glBindTexture(GL_TEXTURE_2D, texture);
+
     glColor4f(fabricColor.r, fabricColor.g, fabricColor.b, 0.5);
     Light::matteMatInit();
-    Cuboid petal = Cuboid(petalWidth, petalLength, depthOfPetal, Point(pivotFront.x, pivotFront.y + 4, pivotFront.z - 0.1));
+    Cuboid petal = Cuboid(petalWidth, petalLength, depthOfPetal, Point(pivotFront.x, pivotFront.y + 4, pivotFront.z - 0.1));glEnable(GL_TEXTURE_2D);
     glBegin(GL_QUAD_STRIP);
 
     float maxBetweenTwoPetals = maxOpenning / (numOfPetals - 1);
     float openedTilNow = 0, remaining = maxBetweenTwoPetals;
+    float fabricHeight = petalLength - fabricCutRadius;
+    float fabricWidth = maxOpenning*M_PI/180 * petalLength + petalWidth*numOfPetals;
+    float fabricPetalStep = petalWidth / fabricWidth; // actual step = 0.1
+    float fabricBetweenStep = maxBetweenTwoPetals*M_PI/180 * petalLength / fabricWidth; // actual step = 0.2;
+    float widthCoord = 1; 
+
 
     glNormal3f(0, 0, 1);
+    
     Point p = petal.getTopRightFacingVer();
+    glTexCoord2d(widthCoord,1);
     glVertex3d(p.x, p.y, p.z + 0.01);
+    
     Point p2 = petal.getMidRightFacingVer(fabricCutRadius / petalLength);
+    glTexCoord2d(widthCoord,0);
     glVertex3d(p2.x, p2.y, p2.z + 0.01);
+
+    widthCoord -= fabricPetalStep;
+
     Point p3 = petal.getTopLeftFacingVer();
+    glTexCoord2d(widthCoord,1);
     glVertex3d(p3.x, p3.y, p3.z + 0.01);
+
     Point p4 = petal.getMidLeftFacingVer(fabricCutRadius / petalLength);
+    glTexCoord2d(widthCoord,0);
     glVertex3d(p4.x, p4.y, p4.z + 0.01);
+
+    widthCoord -= fabricBetweenStep;
 
     for (int i = 0; i < numOfPetals - 1; i++)
     {
@@ -130,16 +163,28 @@ void Fan::drawSurface(unsigned int texture)
         }
         petal.translate(0, 0, -depthOfPetal);
         petal.rotateZ(remaining);
-        glNormal3f(-0.5 * maxBetweenTwoPetals / remaining, 0, 1);
+        glNormal3f(0.5 * maxBetweenTwoPetals / remaining, 0, 1);
+        
         Point p = petal.getTopRightFacingVer();
+    glTexCoord2d(widthCoord,1);
         glVertex3d(p.x, p.y, p.z + 0.01);
+
         Point p2 = petal.getMidRightFacingVer(fabricCutRadius / petalLength);
+    glTexCoord2d(widthCoord,0);
         glVertex3d(p2.x, p2.y, p2.z + 0.01);
         glNormal3f(0, 0, 1);
+
+        widthCoord -= fabricPetalStep;
+
         Point p3 = petal.getTopLeftFacingVer();
+    glTexCoord2d(widthCoord,1);
         glVertex3d(p3.x, p3.y, p3.z + 0.01);
+
         Point p4 = petal.getMidLeftFacingVer(fabricCutRadius / petalLength);
+    glTexCoord2d(widthCoord,0);
         glVertex3d(p4.x, p4.y, p4.z + 0.01);
+
+        widthCoord -= fabricBetweenStep;
     }
     glEnd();
 }
