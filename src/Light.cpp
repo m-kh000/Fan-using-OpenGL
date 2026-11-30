@@ -2,13 +2,12 @@
 #include "Cuboid.h"
 
 GLfloat Light::pos[4] = {0, 0, 0, 1};
+static const GLfloat lightAmb[]  = {0.1, 0.1, 0.1, 1};
+static const GLfloat lightDiff[] = {0.9, 0.9, 0.9, 1};
+static const GLfloat lightSpec[] = {0.3, 0.3, 0.3, 1};
 
-void Light::lightInit()
+void Light::lightFirstInit()
 {
-    static const GLfloat lightAmb[]  = {0.1, 0.1, 0.1, 1};
-    static const GLfloat lightDiff[] = {0.9, 0.9, 0.9, 1};
-    static const GLfloat lightSpec[] = {0.3, 0.3, 0.3, 1};
-
     glEnable(GL_LIGHTING);
     glEnable(GL_LIGHT0);
     glLightfv(GL_LIGHT0, GL_AMBIENT, lightAmb);
@@ -19,20 +18,23 @@ void Light::lightInit()
 
     semiGlossyMatInit();
 }
+void Light::lightEnable(){
+    glEnable(GL_LIGHT0);
+}
+void Light::lightDisable(){
+    glDisable(GL_LIGHT0);
+}
 
 void Light::setLightPos(float x,float y, float z){
     pos[0] = x;
     pos[1] = y;
     pos[2] = z;
     pos[3] = 1;
+    glLightfv(GL_LIGHT0, GL_POSITION, pos);
 }
-void Light::setLightPos(Point p){
-    setLightPos(p.x,p.y,p.z);
-}
-
-void Light::drawLightSource(){
-    Cuboid c = Cuboid(0.1,0.1,0.1,Point(pos[0],pos[1],pos[2]));
-    // c.draw(0);
+void Light::setLightPosAway(){
+    GLfloat tmp[4] = {0, 1000, 0, 1};
+    glLightfv(GL_LIGHT0, GL_POSITION,tmp);
 }
 
 void Light::semiGlossyMatInit()

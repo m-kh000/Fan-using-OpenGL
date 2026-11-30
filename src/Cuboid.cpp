@@ -34,6 +34,12 @@ void Cuboid::rotateZ(float degrees)
     rotZ += degrees;
 }
 
+void Cuboid::draw() const
+{
+    draw(1);
+}
+
+
 void Cuboid::draw(unsigned int woodTexture) const
 {
 
