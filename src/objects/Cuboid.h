@@ -1,6 +1,7 @@
 #pragma once
-#include "gfx.h"
+#include "../helpers/gfx.h"
 #include "Point.h"
+#include "../helpers/Color.h"
 
 
 class Cuboid
@@ -10,6 +11,7 @@ public:
     float rotZ;
     const float width, height, depth;
     const Point ns[6];
+
 
     Cuboid();
 
@@ -24,7 +26,13 @@ public:
     Point getTopRightFacingVer();
     Point getMidLeftFacingVer(float ratio);
     Point getMidRightFacingVer(float ratio);
+    bool inside(const Point& p) const;
 
     void draw() const;
+    void draw(const Color& color) const;
+    void draw(const Color& color, float alpha) const;
     void draw(unsigned int woodTexture) const;
+
+private:
+    void _draw() const;
 };

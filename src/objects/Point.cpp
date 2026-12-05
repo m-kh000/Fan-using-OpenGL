@@ -5,3 +5,7 @@ Point::Point()
 
 Point::Point(float x, float y, float z)
     : x(x) , y(y) , z(z){}
+
+Point Point::copyPlus(float dx,float dy,float dz) const{
+    return Point(x+dx,y+dy,z+dz);
+}

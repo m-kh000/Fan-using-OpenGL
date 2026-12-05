@@ -21,12 +21,17 @@ FetchContent_MakeAvailable(glfw)
 # Every .cpp file in the project goes in this list
 add_executable(app
     src/main.cpp
-    src/Cuboid.cpp
-    src/Point.cpp
-    src/Color.cpp
-    src/Light.cpp
-    src/Helper.cpp
-    src/Fan.cpp
+    src/helpers/Camera.cpp
+    src/helpers/Color.cpp
+    src/helpers/Light.cpp
+    src/helpers/Helper.cpp
+    src/objects/Cuboid.cpp
+    src/objects/Point.cpp
+    src/objects/fish/FishTank.cpp
+    src/objects/fish/Fish.cpp
+    src/objects/fish/FishBody.cpp
+    src/objects/fish/FishTail.cpp
+    src/objects/fish/FishFins.cpp
     include/GLTexture.cpp
     include/Model_3DS.cpp
     include/Texture.cpp

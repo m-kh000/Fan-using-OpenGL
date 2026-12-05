@@ -1,5 +1,5 @@
 #include "Light.h"
-#include "Cuboid.h"
+#include "../objects/Cuboid.h"
 
 GLfloat Light::pos[4] = {0, 0, 0, 1};
 static const GLfloat lightAmb[]  = {0.1, 0.1, 0.1, 1};

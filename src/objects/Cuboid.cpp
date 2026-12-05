@@ -1,8 +1,9 @@
 #include <random>
-#include "gfx.h"
+#include "../helpers/gfx.h"
 #include "Cuboid.h"
 #include "Point.h"
-#include "../include/Texture.h"
+#include "../helpers/Color.h"
+#include "../../include/Texture.h"
 
 Cuboid::Cuboid()
     : center(Point(0, 0, 0.5)), rotZ(0), width(2), height(2), depth(2) {}
@@ -34,18 +35,18 @@ void Cuboid::rotateZ(float degrees)
     rotZ += degrees;
 }
 
-void Cuboid::draw() const
+bool Cuboid::inside(const Point& p) const
 {
-    draw(1);
+    const float halfW = width / 2.0f;
+    const float halfH = height / 2.0f;
+    const float halfD = depth / 2.0f;
+    return p.x >= center.x - halfW && p.x <= center.x + halfW &&
+           p.y >= center.y - halfH && p.y <= center.y + halfH &&
+           p.z >= center.z - halfD && p.z <= center.z + halfD;
 }
 
-
-void Cuboid::draw(unsigned int woodTexture) const
+void Cuboid::_draw() const
 {
-
-    glEnable(GL_TEXTURE_2D);
-    glBindTexture(GL_TEXTURE_2D, woodTexture);
-
     glPushMatrix();
     glTranslatef(center.x, center.y, center.z);
     glRotatef(rotZ, 0.0f, 0.0f, 1.0f);
@@ -57,74 +58,79 @@ void Cuboid::draw(unsigned int woodTexture) const
     glBegin(GL_QUADS);
 
     glNormal3f(0, 0, 1);
-    glTexCoord2d(0, 0);
-    glVertex3f(x0, y0, z1);
-    glTexCoord2d(1, 0);
-    glVertex3f(x1, y0, z1);
-    glTexCoord2d(1, 1);
-    glVertex3f(x1, y1, z1);
-    glTexCoord2d(0, 1);
-    glVertex3f(x0, y1, z1);
+    glTexCoord2f(0, 0); glVertex3f(x0, y0, z1);
+    glTexCoord2f(1, 0); glVertex3f(x1, y0, z1);
+    glTexCoord2f(1, 1); glVertex3f(x1, y1, z1);
+    glTexCoord2f(0, 1); glVertex3f(x0, y1, z1);
 
     glNormal3f(0, 0, -1);
-    glTexCoord2d(0, 0);
-    glVertex3f(x1, y0, z0);
-    glTexCoord2d(1, 0);
-    glVertex3f(x0, y0, z0);
-    glTexCoord2d(1, 1);
-    glVertex3f(x0, y1, z0);
-    glTexCoord2d(0, 1);
-    glVertex3f(x1, y1, z0);
+    glTexCoord2f(0, 0); glVertex3f(x1, y0, z0);
+    glTexCoord2f(1, 0); glVertex3f(x0, y0, z0);
+    glTexCoord2f(1, 1); glVertex3f(x0, y1, z0);
+    glTexCoord2f(0, 1); glVertex3f(x1, y1, z0);
 
     glNormal3f(-1, 0, 0);
-    glTexCoord2d(0, 0);
-    glVertex3f(x0, y0, z0);
-    glTexCoord2d(1, 0);
-    glVertex3f(x0, y0, z1);
-    glTexCoord2d(1, 1);
-    glVertex3f(x0, y1, z1);
-    glTexCoord2d(0, 1);
-    glVertex3f(x0, y1, z0);
+    glTexCoord2f(0, 0); glVertex3f(x0, y0, z0);
+    glTexCoord2f(1, 0); glVertex3f(x0, y0, z1);
+    glTexCoord2f(1, 1); glVertex3f(x0, y1, z1);
+    glTexCoord2f(0, 1); glVertex3f(x0, y1, z0);
 
     glNormal3f(1, 0, 0);
-    glTexCoord2d(0, 0);
-    glVertex3f(x1, y0, z1);
-    glTexCoord2d(1, 0);
-    glVertex3f(x1, y0, z0);
-    glTexCoord2d(1, 1);
-    glVertex3f(x1, y1, z0);
-    glTexCoord2d(0, 1);
-    glVertex3f(x1, y1, z1);
+    glTexCoord2f(0, 0); glVertex3f(x1, y0, z1);
+    glTexCoord2f(1, 0); glVertex3f(x1, y0, z0);
+    glTexCoord2f(1, 1); glVertex3f(x1, y1, z0);
+    glTexCoord2f(0, 1); glVertex3f(x1, y1, z1);
 
     glNormal3f(0, 1, 0);
-    glTexCoord2d(0, 0);
-    glVertex3f(x0, y1, z1);
-    glTexCoord2d(1, 0);
-    glVertex3f(x1, y1, z1);
-    glTexCoord2d(1, 1);
-    glVertex3f(x1, y1, z0);
-    glTexCoord2d(0, 1);
-    glVertex3f(x0, y1, z0);
+    glTexCoord2f(0, 0); glVertex3f(x0, y1, z1);
+    glTexCoord2f(1, 0); glVertex3f(x1, y1, z1);
+    glTexCoord2f(1, 1); glVertex3f(x1, y1, z0);
+    glTexCoord2f(0, 1); glVertex3f(x0, y1, z0);
 
     glNormal3f(0, -1, 0);
-    glTexCoord2d(0, 0);
-    glVertex3f(x0, y0, z0);
-    glTexCoord2d(1, 0);
-    glVertex3f(x1, y0, z0);
-    glTexCoord2d(1, 1);
-    glVertex3f(x1, y0, z1);
-    glTexCoord2d(0, 1);
-    glVertex3f(x0, y0, z1);
+    glTexCoord2f(0, 0); glVertex3f(x0, y0, z0);
+    glTexCoord2f(1, 0); glVertex3f(x1, y0, z0);
+    glTexCoord2f(1, 1); glVertex3f(x1, y0, z1);
+    glTexCoord2f(0, 1); glVertex3f(x0, y0, z1);
 
     glEnd();
     glPopMatrix();
+}
 
-    glMatrixMode(GL_TEXTURE);
-    glPopMatrix();
-    glMatrixMode(GL_MODELVIEW);
-
-    glPopAttrib();
+void Cuboid::draw() const
+{
     glDisable(GL_TEXTURE_2D);
+    glDisable(GL_BLEND);
+    glColor3f(1.0f, 1.0f, 1.0f);
+    _draw();
+}
+
+void Cuboid::draw(const Color& color) const
+{
+    glDisable(GL_TEXTURE_2D);
+    glDisable(GL_BLEND);
+    glColor3f(color.r, color.g, color.b);
+    _draw();
+}
+
+void Cuboid::draw(const Color& color, float alpha) const
+{
+    glDisable(GL_TEXTURE_2D);
+    alpha = std::max(0.0f, std::min(1.0f, alpha));
+    glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
+    glEnable(GL_BLEND);
+    glColor4f(color.r, color.g, color.b, alpha);
+    _draw();
+    glDisable(GL_BLEND);
+}
+
+void Cuboid::draw(unsigned int woodTexture) const
+{
+    glEnable(GL_TEXTURE_2D);
+    glBindTexture(GL_TEXTURE_2D, woodTexture);
+    glDisable(GL_BLEND);
+    glColor3f(1.0f, 1.0f, 1.0f);
+    _draw();
 }
 
 static Point getRotatedPoint(const Cuboid &cuboid, float localX, float localY)
