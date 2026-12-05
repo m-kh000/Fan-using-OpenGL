@@ -32,6 +32,8 @@ public:
     void draw(const Color& color) const;
     void draw(const Color& color, float alpha) const;
     void draw(unsigned int woodTexture) const;
+    void drawSkybox(unsigned int front, unsigned int back, unsigned int left,
+                    unsigned int right, unsigned int top, unsigned int bottom) const;
 
 private:
     void _draw() const;

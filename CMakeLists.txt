@@ -26,6 +26,7 @@ add_executable(app
     src/helpers/Light.cpp
     src/helpers/Helper.cpp
     src/objects/Cuboid.cpp
+    src/objects/Skybox.cpp
     src/objects/Point.cpp
     src/objects/fish/FishTank.cpp
     src/objects/fish/Fish.cpp
@@ -38,5 +39,8 @@ add_executable(app
 )
 
 target_link_libraries(app PRIVATE glfw OpenGL::GL OpenGL::GLU)
+target_compile_definitions(app PRIVATE
+    ASSET_DIR="${CMAKE_CURRENT_SOURCE_DIR}/assets"
+)
 set_target_properties(app PROPERTIES
     RUNTIME_OUTPUT_DIRECTORY "$<1:${CMAKE_BINARY_DIR}/bin>")

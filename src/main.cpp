@@ -1,5 +1,6 @@
 #include "helpers/gfx.h"
 #include "objects/Cuboid.h"
+#include "objects/Skybox.h"
 #include "helpers/Light.h"
 #include "helpers/Camera.h"
 #include "../include/Texture.h"
@@ -8,8 +9,9 @@
 #include "objects/fish/FishTail.h"
 #include "objects/fish/Fish.h"
 #include "objects/fish/FishFins.h"
+#include <filesystem>
 
-FishTank ft(32.0f, 24.0f, 20.0f, Point(0.0f, 0.0f, 0.0f), 0.4 , 0.05f);
+FishTank ft(32.0f, 24.0f, 20.0f, Point(0.0f, 0.0f, 0.0f), 0.4 , 0.2f);
 
 
 
@@ -193,9 +195,11 @@ int main()
     Light::lightFirstInit();
     Light::setLightPos(-6, 6, -16);
     camera.translateForward(-70);
-    unsigned int woodTexture = LoadTexture("assets/textures/wood 5.jpg");
-    unsigned int fabricTexture = LoadTexture("assets/textures/fab50.jpg");
+    unsigned int woodTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/wood 5.jpg").string());
+    unsigned int fabricTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/fab50.jpg").string());
 
+    
+    Skybox skybox(std::filesystem::path(ASSET_DIR) / "skybox" / "s2");
     while (!glfwWindowShouldClose(window))
     {
         int width, height;
@@ -209,7 +213,7 @@ int main()
 
         glMatrixMode(GL_PROJECTION);
         glLoadIdentity();
-        gluPerspective(45.0, (double)width / (double)height, 0.1, 100.0);
+        gluPerspective(45.0, (double)width / (double)height, 0.1, 300.0);
 
         glMatrixMode(GL_MODELVIEW);
         glLoadIdentity();
@@ -220,6 +224,8 @@ int main()
         
         glRotatef(rotY, 1.0f, 0.0f, 0.0f);
         glRotatef(rotX, 0.0f, 1.0f, 0.0f);
+
+        skybox.draw();
 
         glPushMatrix();
         fishAngle += 0.07;
@@ -241,6 +247,7 @@ int main()
         glfwSwapBuffers(window);
         glfwPollEvents();
     }
+    
 
     glfwDestroyWindow(window);
     glfwTerminate();

@@ -133,6 +133,78 @@ void Cuboid::draw(unsigned int woodTexture) const
     _draw();
 }
 
+void Cuboid::drawSkybox(unsigned int front, unsigned int back, unsigned int left,
+                        unsigned int right, unsigned int top, unsigned int bottom) const
+{
+    glPushAttrib(GL_ALL_ATTRIB_BITS);
+    glDisable(GL_LIGHTING);
+    glDisable(GL_CULL_FACE);
+    glEnable(GL_TEXTURE_2D);
+    glEnable(GL_DEPTH_TEST);
+    glDepthMask(GL_TRUE);
+    glDepthFunc(GL_LEQUAL);
+    glColor3f(1.0f, 1.0f, 1.0f);
+
+    glPushMatrix();
+    glTranslatef(center.x, center.y, center.z);
+    glRotatef(rotZ, 0.0f, 0.0f, 1.0f);
+
+    const float x0 = -width / 2, x1 = width / 2;
+    const float y0 = -height / 2, y1 = height / 2;
+    const float z0 = -depth / 2, z1 = depth / 2;
+
+    glBindTexture(GL_TEXTURE_2D, front);
+    glBegin(GL_QUADS);
+    glTexCoord2f(1, 1); glVertex3f(x0, y0, z1);
+    glTexCoord2f(0, 1); glVertex3f(x1, y0, z1);
+    glTexCoord2f(0, 0); glVertex3f(x1, y1, z1);
+    glTexCoord2f(1, 0); glVertex3f(x0, y1, z1);
+    glEnd();
+
+    glBindTexture(GL_TEXTURE_2D, back);
+    glBegin(GL_QUADS);
+    glTexCoord2f(1, 1); glVertex3f(x1, y0, z0);
+    glTexCoord2f(0, 1); glVertex3f(x0, y0, z0);
+    glTexCoord2f(0, 0); glVertex3f(x0, y1, z0);
+    glTexCoord2f(1, 0); glVertex3f(x1, y1, z0);
+    glEnd();
+
+    glBindTexture(GL_TEXTURE_2D, right);
+    glBegin(GL_QUADS);
+    glTexCoord2f(1, 1); glVertex3f(x0, y0, z0);
+    glTexCoord2f(0, 1); glVertex3f(x0, y0, z1);
+    glTexCoord2f(0, 0); glVertex3f(x0, y1, z1);
+    glTexCoord2f(1, 0); glVertex3f(x0, y1, z0);
+    glEnd();
+
+    glBindTexture(GL_TEXTURE_2D, left);
+    glBegin(GL_QUADS);
+    glTexCoord2f(1, 1); glVertex3f(x1, y0, z1);
+    glTexCoord2f(0, 1); glVertex3f(x1, y0, z0);
+    glTexCoord2f(0, 0); glVertex3f(x1, y1, z0);
+    glTexCoord2f(1, 0); glVertex3f(x1, y1, z1);
+    glEnd();
+
+    glBindTexture(GL_TEXTURE_2D, top);
+    glBegin(GL_QUADS);
+    glTexCoord2f(1, 0); glVertex3f(x0, y1, z1);
+    glTexCoord2f(1, 1); glVertex3f(x1, y1, z1);
+    glTexCoord2f(0, 1); glVertex3f(x1, y1, z0);
+    glTexCoord2f(0, 0); glVertex3f(x0, y1, z0);
+    glEnd();
+
+    glBindTexture(GL_TEXTURE_2D, bottom);
+    glBegin(GL_QUADS);
+    glTexCoord2f(1, 1); glVertex3f(x0, y0, z0);
+    glTexCoord2f(0, 1); glVertex3f(x1, y0, z0);
+    glTexCoord2f(0, 0); glVertex3f(x1, y0, z1);
+    glTexCoord2f(1, 0); glVertex3f(x0, y0, z1);
+    glEnd();
+
+    glPopMatrix();
+    glPopAttrib();
+}
+
 static Point getRotatedPoint(const Cuboid &cuboid, float localX, float localY)
 {
     const float radians = cuboid.rotZ * static_cast<float>(M_PI) / 180.0f;
