@@ -55,43 +55,53 @@ void Cuboid::_draw() const
     const float y0 = -height / 2, y1 = height / 2;
     const float z0 = -depth / 2, z1 = depth / 2;
 
+    const float frontMax = std::max(width, height);
+    const float frontU = width / frontMax;
+    const float frontV = height / frontMax;
+    const float sideMax = std::max(depth, height);
+    const float sideU = depth / sideMax;
+    const float sideV = height / sideMax;
+    const float horizontalMax = std::max(width, depth);
+    const float horizontalU = width / horizontalMax;
+    const float horizontalV = depth / horizontalMax;
+
     glBegin(GL_QUADS);
 
     glNormal3f(0, 0, 1);
     glTexCoord2f(0, 0); glVertex3f(x0, y0, z1);
-    glTexCoord2f(1, 0); glVertex3f(x1, y0, z1);
-    glTexCoord2f(1, 1); glVertex3f(x1, y1, z1);
-    glTexCoord2f(0, 1); glVertex3f(x0, y1, z1);
+    glTexCoord2f(frontU, 0); glVertex3f(x1, y0, z1);
+    glTexCoord2f(frontU, frontV); glVertex3f(x1, y1, z1);
+    glTexCoord2f(0, frontV); glVertex3f(x0, y1, z1);
 
     glNormal3f(0, 0, -1);
     glTexCoord2f(0, 0); glVertex3f(x1, y0, z0);
-    glTexCoord2f(1, 0); glVertex3f(x0, y0, z0);
-    glTexCoord2f(1, 1); glVertex3f(x0, y1, z0);
-    glTexCoord2f(0, 1); glVertex3f(x1, y1, z0);
+    glTexCoord2f(frontU, 0); glVertex3f(x0, y0, z0);
+    glTexCoord2f(frontU, frontV); glVertex3f(x0, y1, z0);
+    glTexCoord2f(0, frontV); glVertex3f(x1, y1, z0);
 
     glNormal3f(-1, 0, 0);
     glTexCoord2f(0, 0); glVertex3f(x0, y0, z0);
-    glTexCoord2f(1, 0); glVertex3f(x0, y0, z1);
-    glTexCoord2f(1, 1); glVertex3f(x0, y1, z1);
-    glTexCoord2f(0, 1); glVertex3f(x0, y1, z0);
+    glTexCoord2f(sideU, 0); glVertex3f(x0, y0, z1);
+    glTexCoord2f(sideU, sideV); glVertex3f(x0, y1, z1);
+    glTexCoord2f(0, sideV); glVertex3f(x0, y1, z0);
 
     glNormal3f(1, 0, 0);
     glTexCoord2f(0, 0); glVertex3f(x1, y0, z1);
-    glTexCoord2f(1, 0); glVertex3f(x1, y0, z0);
-    glTexCoord2f(1, 1); glVertex3f(x1, y1, z0);
-    glTexCoord2f(0, 1); glVertex3f(x1, y1, z1);
+    glTexCoord2f(sideU, 0); glVertex3f(x1, y0, z0);
+    glTexCoord2f(sideU, sideV); glVertex3f(x1, y1, z0);
+    glTexCoord2f(0, sideV); glVertex3f(x1, y1, z1);
 
     glNormal3f(0, 1, 0);
     glTexCoord2f(0, 0); glVertex3f(x0, y1, z1);
-    glTexCoord2f(1, 0); glVertex3f(x1, y1, z1);
-    glTexCoord2f(1, 1); glVertex3f(x1, y1, z0);
-    glTexCoord2f(0, 1); glVertex3f(x0, y1, z0);
+    glTexCoord2f(horizontalU, 0); glVertex3f(x1, y1, z1);
+    glTexCoord2f(horizontalU, horizontalV); glVertex3f(x1, y1, z0);
+    glTexCoord2f(0, horizontalV); glVertex3f(x0, y1, z0);
 
     glNormal3f(0, -1, 0);
     glTexCoord2f(0, 0); glVertex3f(x0, y0, z0);
-    glTexCoord2f(1, 0); glVertex3f(x1, y0, z0);
-    glTexCoord2f(1, 1); glVertex3f(x1, y0, z1);
-    glTexCoord2f(0, 1); glVertex3f(x0, y0, z1);
+    glTexCoord2f(horizontalU, 0); glVertex3f(x1, y0, z0);
+    glTexCoord2f(horizontalU, horizontalV); glVertex3f(x1, y0, z1);
+    glTexCoord2f(0, horizontalV); glVertex3f(x0, y0, z1);
 
     glEnd();
     glPopMatrix();
@@ -153,59 +163,69 @@ void Cuboid::drawSkybox(unsigned int front, unsigned int back, unsigned int left
     const float y0 = -height / 2, y1 = height / 2;
     const float z0 = -depth / 2, z1 = depth / 2;
 
+    const float frontMax = std::max(width, height);
+    const float frontU = width / frontMax;
+    const float frontV = height / frontMax;
+    const float sideMax = std::max(depth, height);
+    const float sideU = depth / sideMax;
+    const float sideV = height / sideMax;
+    const float horizontalMax = std::max(width, depth);
+    const float horizontalU = depth / horizontalMax;
+    const float horizontalV = width / horizontalMax;
+
     glBindTexture(GL_TEXTURE_2D, front);
     glBegin(GL_QUADS);
-    glTexCoord2f(1, 1); glVertex3f(x0, y0, z1);
-    glTexCoord2f(0, 1); glVertex3f(x1, y0, z1);
+    glTexCoord2f(frontU, frontV); glVertex3f(x0, y0, z1);
+    glTexCoord2f(0, frontV); glVertex3f(x1, y0, z1);
     glTexCoord2f(0, 0); glVertex3f(x1, y1, z1);
-    glTexCoord2f(1, 0); glVertex3f(x0, y1, z1);
+    glTexCoord2f(frontU, 0); glVertex3f(x0, y1, z1);
     glEnd();
 
     glBindTexture(GL_TEXTURE_2D, back);
     glBegin(GL_QUADS);
-    glTexCoord2f(1, 1); glVertex3f(x1, y0, z0);
-    glTexCoord2f(0, 1); glVertex3f(x0, y0, z0);
+    glTexCoord2f(frontU, frontV); glVertex3f(x1, y0, z0);
+    glTexCoord2f(0, frontV); glVertex3f(x0, y0, z0);
     glTexCoord2f(0, 0); glVertex3f(x0, y1, z0);
-    glTexCoord2f(1, 0); glVertex3f(x1, y1, z0);
+    glTexCoord2f(frontU, 0); glVertex3f(x1, y1, z0);
     glEnd();
 
     glBindTexture(GL_TEXTURE_2D, right);
     glBegin(GL_QUADS);
-    glTexCoord2f(1, 1); glVertex3f(x0, y0, z0);
-    glTexCoord2f(0, 1); glVertex3f(x0, y0, z1);
+    glTexCoord2f(sideU, sideV); glVertex3f(x0, y0, z0);
+    glTexCoord2f(0, sideV); glVertex3f(x0, y0, z1);
     glTexCoord2f(0, 0); glVertex3f(x0, y1, z1);
-    glTexCoord2f(1, 0); glVertex3f(x0, y1, z0);
+    glTexCoord2f(sideU, 0); glVertex3f(x0, y1, z0);
     glEnd();
 
     glBindTexture(GL_TEXTURE_2D, left);
     glBegin(GL_QUADS);
-    glTexCoord2f(1, 1); glVertex3f(x1, y0, z1);
-    glTexCoord2f(0, 1); glVertex3f(x1, y0, z0);
+    glTexCoord2f(sideU, sideV); glVertex3f(x1, y0, z1);
+    glTexCoord2f(0, sideV); glVertex3f(x1, y0, z0);
     glTexCoord2f(0, 0); glVertex3f(x1, y1, z0);
-    glTexCoord2f(1, 0); glVertex3f(x1, y1, z1);
+    glTexCoord2f(sideU, 0); glVertex3f(x1, y1, z1);
     glEnd();
 
     glBindTexture(GL_TEXTURE_2D, top);
     glBegin(GL_QUADS);
-    glTexCoord2f(1, 0); glVertex3f(x0, y1, z1);
-    glTexCoord2f(1, 1); glVertex3f(x1, y1, z1);
-    glTexCoord2f(0, 1); glVertex3f(x1, y1, z0);
+    glTexCoord2f(horizontalU, 0); glVertex3f(x0, y1, z1);
+    glTexCoord2f(horizontalU, horizontalV); glVertex3f(x1, y1, z1);
+    glTexCoord2f(0, horizontalV); glVertex3f(x1, y1, z0);
     glTexCoord2f(0, 0); glVertex3f(x0, y1, z0);
     glEnd();
 
     glBindTexture(GL_TEXTURE_2D, bottom);
     glBegin(GL_QUADS);
-    glTexCoord2f(1, 1); glVertex3f(x0, y0, z0);
-    glTexCoord2f(0, 1); glVertex3f(x1, y0, z0);
+    glTexCoord2f(horizontalU, horizontalV); glVertex3f(x0, y0, z0);
+    glTexCoord2f(0, horizontalV); glVertex3f(x1, y0, z0);
     glTexCoord2f(0, 0); glVertex3f(x1, y0, z1);
-    glTexCoord2f(1, 0); glVertex3f(x0, y0, z1);
+    glTexCoord2f(horizontalU, 0); glVertex3f(x0, y0, z1);
     glEnd();
 
     glPopMatrix();
     glPopAttrib();
 }
 
-static Point getRotatedPoint(const Cuboid &cuboid, float localX, float localY)
+static Point getRotatedPoint(const Cuboid &cuboid, float localX, float localY, float localZ)
 {
     const float radians = cuboid.rotZ * static_cast<float>(M_PI) / 180.0f;
     const float cosine = std::cos(radians);
@@ -214,27 +234,47 @@ static Point getRotatedPoint(const Cuboid &cuboid, float localX, float localY)
     return Point(
         cuboid.center.x + localX * cosine - localY * sine,
         cuboid.center.y + localX * sine + localY * cosine,
-        cuboid.center.z + cuboid.depth / 2);
+        cuboid.center.z + localZ);
 }
 
 Point Cuboid::getTopLeftFacingVer()
 {
-    return getRotatedPoint(*this, -width / 2, height / 2);
+    return getRotatedPoint(*this, -width / 2, height / 2, depth / 2);
 }
 
 Point Cuboid::getTopRightFacingVer()
 {
-    return getRotatedPoint(*this, width / 2, height / 2);
+    return getRotatedPoint(*this, width / 2, height / 2, depth / 2);
+}
+
+Point Cuboid::getTopAngle1() const
+{
+    return getRotatedPoint(*this, -width / 2, height / 2, depth / 2);
+}
+
+Point Cuboid::getTopAngle2() const
+{
+    return getRotatedPoint(*this, width / 2, height / 2, depth / 2);
+}
+
+Point Cuboid::getTopAngle3() const
+{
+    return getRotatedPoint(*this, width / 2, height / 2, -depth / 2);
+}
+
+Point Cuboid::getTopAngle4() const
+{
+    return getRotatedPoint(*this, -width / 2, height / 2, -depth / 2);
 }
 
 Point Cuboid::getMidLeftFacingVer(float ratio)
 {
     ratio = std::max(std::min(ratio, 1.0f), 0.0f);
-    return getRotatedPoint(*this, -width / 2, -height / 2 + height * ratio);
+    return getRotatedPoint(*this, -width / 2, -height / 2 + height * ratio, depth / 2);
 }
 
 Point Cuboid::getMidRightFacingVer(float ratio)
 {
     ratio = std::max(std::min(ratio, 1.0f), 0.0f);
-    return getRotatedPoint(*this, width / 2, -height / 2 + height * ratio);
+    return getRotatedPoint(*this, width / 2, -height / 2 + height * ratio, depth / 2);
 }

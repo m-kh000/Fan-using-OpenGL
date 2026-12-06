@@ -24,6 +24,10 @@ public:
 
     Point getTopLeftFacingVer();
     Point getTopRightFacingVer();
+    Point getTopAngle1() const;
+    Point getTopAngle2() const;
+    Point getTopAngle3() const;
+    Point getTopAngle4() const;
     Point getMidLeftFacingVer(float ratio);
     Point getMidRightFacingVer(float ratio);
     bool inside(const Point& p) const;

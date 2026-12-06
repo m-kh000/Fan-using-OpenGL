@@ -26,13 +26,18 @@ add_executable(app
     src/helpers/Light.cpp
     src/helpers/Helper.cpp
     src/objects/Cuboid.cpp
+    src/objects/Lamb.cpp
+    src/objects/Lamp.cpp
     src/objects/Skybox.cpp
     src/objects/Point.cpp
+    src/objects/Plant.cpp
     src/objects/fish/FishTank.cpp
     src/objects/fish/Fish.cpp
     src/objects/fish/FishBody.cpp
     src/objects/fish/FishTail.cpp
     src/objects/fish/FishFins.cpp
+    src/objects/rocks/Rock.cpp
+    src/objects/rocks/RockLayer.cpp
     include/GLTexture.cpp
     include/Model_3DS.cpp
     include/Texture.cpp
