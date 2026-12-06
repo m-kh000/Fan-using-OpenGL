@@ -143,11 +143,9 @@ void Cuboid::draw(unsigned int woodTexture) const
     _draw();
 }
 
-void Cuboid::drawSkybox(unsigned int front, unsigned int back, unsigned int left,
-                        unsigned int right, unsigned int top, unsigned int bottom) const
+void Cuboid::drawSkybox(unsigned int front, unsigned int back, unsigned int left, unsigned int right, unsigned int top, unsigned int bottom) const
 {
     glPushAttrib(GL_ALL_ATTRIB_BITS);
-    glDisable(GL_LIGHTING);
     glDisable(GL_CULL_FACE);
     glEnable(GL_TEXTURE_2D);
     glEnable(GL_DEPTH_TEST);

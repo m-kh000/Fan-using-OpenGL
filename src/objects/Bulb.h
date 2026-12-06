@@ -1,9 +1,9 @@
 #pragma once
 
-class Lamb
+class Bulb
 {
 public:
-    explicit Lamb(float size);
+    explicit Bulb(float size);
 
     void draw() const;
 

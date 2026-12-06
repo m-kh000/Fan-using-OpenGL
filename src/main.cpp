@@ -15,7 +15,7 @@
 #include <filesystem>
 
 FishTank ft(32.0f, 24.0f, 20.0f, Point(0.0f, 0.0f, 0.0f), 0.4, 0.2f);
-Lamp lamp(Point(0.0f, -12.0f, 10.0f), Point(0.0f, 12.0f, 10.0f), 0.45f, 0.5f, 7.0f);
+Lamp lamp(Point(0.0f, -12.0f, 10.0f), Point(0.0f, 12.0f, 10.0f), 5.5f, 0.9f);
 Cuboid sandFloor(31.1f, 2.1, 19.1f, Point(0.0f, -10.5f, 0.0f));
 Cuboid rockBounds(31.1f, 22, 19.1f, Point(0.0f, 1, 0.0f));
 Cuboid fishBounds(26.0f, 24.0f, 14.0f, Point(0.0f, 0.0f, 0.0f));
@@ -102,7 +102,6 @@ int main()
     glDepthFunc(GL_LESS);
 
     Light::lightFirstInit();
-    Light::setLightPos(-6, 6, -16);
     camera.translateForward(-40);
     unsigned int leafTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/leaf 3.jpg").string());
     unsigned int sandTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/sand 3.jpg").string());
@@ -134,9 +133,8 @@ int main()
         glRotatef(rotY, 1.0f, 0.0f, 0.0f);
         glRotatef(rotX, 0.0f, 1.0f, 0.0f);
 
-        Light::setLightPos(-6, 6, -1);
-        skybox.draw();
         lamp.draw();
+        skybox.draw();
         sandFloor.draw(sandTexture);
         rl.draw(sandTexture);
 

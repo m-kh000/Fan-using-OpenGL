@@ -3,8 +3,8 @@
 
 GLfloat Light::pos[4] = {0, 0, 0, 1};
 static const GLfloat lightAmb[]  = {0.1, 0.1, 0.1, 1};
-static const GLfloat lightDiff[] = {0.9, 0.9, 0.9, 1};
-static const GLfloat lightSpec[] = {0.3, 0.3, 0.3, 1};
+static const GLfloat lightDiff[] = {1,1,1, 1};
+static const GLfloat lightSpec[] = {0.5, 0.5, 0.5, 1};
 
 void Light::lightFirstInit()
 {
