@@ -72,6 +72,8 @@ float rotX = 0, rotY = 0;
 bool isDragging = false;
 double lastMouseX = 0.0, lastMouseY = 0.0;
 double fishAngle = 0.0;
+int lightCounter = 0;
+Light mainLight;
 
 void toggleLight();
 void cursorPositionCallback(GLFWwindow *window, double xposition, double yposition);
@@ -101,7 +103,7 @@ int main()
     glEnable(GL_DEPTH_TEST);
     glDepthFunc(GL_LESS);
 
-    Light::lightFirstInit();
+    mainLight.lightFirstInit();
     camera.translateForward(-40);
     unsigned int leafTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/leaf 3.jpg").string());
     unsigned int sandTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/sand 3.jpg").string());
@@ -213,6 +215,31 @@ void mouseButtonCallback(GLFWwindow *window, int button, int action, int mods)
     }
 }
 
+void toggleLight(){
+    lightCounter++;
+    int tmp = lightCounter%5;
+    switch (tmp)
+    {
+    case 0 :
+        mainLight.setLightColor(1,1,1);
+        break;
+    case 1 :
+        mainLight.setLightColor(1,0,0);
+        break;
+    case 2 :
+        mainLight.setLightColor(0,1,0);
+        break;
+    case 3 :
+        mainLight.setLightColor(0,0,1);
+        break;
+    case 4 :
+        mainLight.setLightColor(0,0,0);
+        break;
+    default:
+        break;
+    }
+}
+
 void keyCallback(GLFWwindow *window, int key, int scancode, int action, int mods)
 {
     if (action != GLFW_PRESS && action != GLFW_REPEAT)
@@ -230,8 +257,8 @@ void keyCallback(GLFWwindow *window, int key, int scancode, int action, int mods
         camera.translateForward(0.5f);
     else if (key == GLFW_KEY_S)
         camera.translateForward(-0.5f);
-    // else if (key == 76)
-    // toggleLight();
+    else if (key == 76)
+        toggleLight();
     else if (key == GLFW_KEY_ESCAPE)
         glfwSetWindowShouldClose(window, GLFW_TRUE);
     else

@@ -17,7 +17,7 @@ void Bulb::draw() const
     glPushMatrix();
     GLUquadric* bulb = gluNewQuadric();
 
-        Light::setLightPos(0, -size/2, 0);
+        Light::setLightPos(0.0f, -size/2, 0);
     if (bulb)
     {
         gluSphere(bulb, size * 0.38f, 16, 12);

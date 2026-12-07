@@ -35,10 +35,10 @@ void Plant::draw(double angle) const
 {
     glPushAttrib(GL_ALL_ATTRIB_BITS);
 
-    glDisable(GL_LIGHTING);
     glDisable(GL_CULL_FACE);
+    
+    glEnable(GL_LIGHTING);
     glEnable(GL_TEXTURE_2D);
-
     glEnable(GL_DEPTH_TEST);
     glDepthMask(GL_TRUE);
     glDepthFunc(GL_LEQUAL);
@@ -50,7 +50,6 @@ void Plant::draw(double angle) const
     const float zFrontOffset = depth / 2.0f;
     const float zBackOffset = -depth / 2.0f;
 
-    // Prevent division by zero when the leaf is extremely narrow.
     const float textureMax = std::max(length, width);
 
     const float frontU = width / textureMax;
@@ -64,7 +63,6 @@ void Plant::draw(double angle) const
     const float horizontalU = width / horizontalMax;
     const float horizontalV = depth / horizontalMax;
 
-    // Bind the plant texture.
     if (texture != 0)
         glBindTexture(GL_TEXTURE_2D, texture);
 

@@ -5,13 +5,15 @@
 class Light
 {
 public:
-    static GLfloat pos[];
+    // GLfloat pos[];
 
-    static void lightFirstInit();
-    static void lightEnable();
-    static void lightDisable();
+    void lightFirstInit();
+    void lightEnable();
+    void lightDisable();
     static void setLightPos(float x, float y, float z);
-    static void setLightPosAway();
-    static void semiGlossyMatInit();
-    static void matteMatInit();
+    void setMainLightPos(float x, float y, float z);
+    void setLightPosAway();
+    void semiGlossyMatInit();
+    void matteMatInit();
+    void setLightColor(float r, float g, float b);
 };
