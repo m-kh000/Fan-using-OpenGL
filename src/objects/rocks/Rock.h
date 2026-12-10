@@ -1,4 +1,3 @@
-
 #pragma once
 
 #include <vector>
@@ -19,6 +18,5 @@ private:
     int slices;
     int stacks;
 
-    // Calculate a normal and draw a polygon using Newell's method.
     static void drawFace(const std::vector<Point>& points);
 };

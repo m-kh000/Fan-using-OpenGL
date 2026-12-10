@@ -12,6 +12,7 @@ public:
 
     Point getTailUpperPoint() const;
     Point getTailLowerPoint() const;
+    Point getMouthPoint() const;
     Point getLeftFinCenter() const;
     Point getRightFinCenter() const;
 

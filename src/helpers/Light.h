@@ -5,8 +5,6 @@
 class Light
 {
 public:
-    // GLfloat pos[];
-
     void lightFirstInit();
     void lightEnable();
     void lightDisable();

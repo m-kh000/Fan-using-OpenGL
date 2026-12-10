@@ -31,6 +31,8 @@ add_executable(app
     src/objects/Skybox.cpp
     src/objects/Point.cpp
     src/objects/Plant.cpp
+    src/objects/Food.cpp
+    src/objects/Water.cpp
     src/objects/fish/FishTank.cpp
     src/objects/fish/Fish.cpp
     src/objects/fish/FishBody.cpp

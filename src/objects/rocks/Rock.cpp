@@ -1,4 +1,3 @@
-
 #include "Rock.h"
 
 #include <cmath>
@@ -34,7 +33,6 @@ void Rock::drawFace(const std::vector<Point>& points)
     float ny = 0.0f;
     float nz = 0.0f;
 
-    // Newell's method for calculating the polygon normal.
     for (std::size_t i = 0; i < points.size(); ++i)
     {
         const Point& current = points[i];
@@ -67,7 +65,6 @@ void Rock::drawFace(const std::vector<Point>& points)
 
 void Rock::draw() const
 {
-    // Generate the horizontal rings of the ellipsoid.
     std::vector<std::vector<Point>> rings(stacks + 1);
 
     for (int i = 1; i < stacks; ++i)
@@ -94,7 +91,6 @@ void Rock::draw() const
         }
     }
 
-    // Top and bottom points.
     Point top(
         center.x,
         center.y + height,
@@ -108,7 +104,6 @@ void Rock::draw() const
     );
 
 
-    // ---------------- TOP ----------------
 
     for (int j = 0; j < slices; ++j)
     {
@@ -121,7 +116,6 @@ void Rock::draw() const
         });
     }
 
-    // ---------------- MIDDLE ----------------
 
     for (int i = 1; i < stacks - 1; ++i)
     {
@@ -138,7 +132,6 @@ void Rock::draw() const
         }
     }
 
-    // ---------------- BOTTOM ----------------
 
     for (int j = 0; j < slices; ++j)
     {

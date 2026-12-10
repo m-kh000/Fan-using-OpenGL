@@ -1,5 +1,6 @@
 #include "FishBody.h"
 #include "../../helpers/Helper.h"
+#include <algorithm>
 
 FishBody::FishBody(float width, const std::vector<Point>& shape, Point centerOfFin)
     : centerOfFin(centerOfFin), center(), width(width), shape(shape)
@@ -42,6 +43,19 @@ Point FishBody::getTailUpperPoint() const
 Point FishBody::getTailLowerPoint() const
 {
     return tailLowerPoint;
+}
+
+Point FishBody::getMouthPoint() const
+{
+    if (shape.empty())
+    {
+        return Point();
+    }
+
+    return *std::min_element(shape.begin(), shape.end(), [](const Point& left, const Point& right)
+    {
+        return left.x < right.x;
+    });
 }
 
 Point FishBody::getLeftFinCenter() const

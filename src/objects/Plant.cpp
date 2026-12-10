@@ -1,4 +1,3 @@
-
 #include "Plant.h"
 #include "../helpers/Helper.h"
 #include <cmath>
@@ -80,15 +79,10 @@ void Plant::draw(double angle) const
         float z1 = getZ(t1, angle);
         float z2 = getZ(t2, angle);
 
-        // Four corners of the front surface.
         float frontZ1 = z1 + zFrontOffset;
         float frontZ2 = z2 + zFrontOffset;
-
-        // Four corners of the back surface.
         float backZ1 = z1 + zBackOffset;
         float backZ2 = z2 + zBackOffset;
-
-        // ---------------- FRONT ----------------
 
         glBegin(GL_QUADS);
 
@@ -108,8 +102,6 @@ void Plant::draw(double angle) const
 
         glEnd();
 
-        // ---------------- BACK ----------------
-
         glBegin(GL_QUADS);
 
         glNormal3f(0.0f, 0.0f, -1.0f);
@@ -127,8 +119,6 @@ void Plant::draw(double angle) const
         glVertex3f(w2, y2, backZ2);
 
         glEnd();
-
-        // ---------------- RIGHT EDGE ----------------
 
         glBegin(GL_QUADS);
 
@@ -148,8 +138,6 @@ void Plant::draw(double angle) const
 
         glEnd();
 
-        // ---------------- LEFT EDGE ----------------
-
         glBegin(GL_QUADS);
 
         glNormal3f(-1.0f, 0.0f, 0.0f);
@@ -167,9 +155,6 @@ void Plant::draw(double angle) const
         glVertex3f(-w2, y2, frontZ2);
 
         glEnd();
-
-        // ---------------- BOTTOM EDGE ----------------
-        // Only draw this on the first section.
 
         if (i == 0)
         {

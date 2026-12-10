@@ -11,19 +11,24 @@
 #include "objects/fish/Fish.h"
 #include "objects/fish/FishFins.h"
 #include "objects/Plant.h"
+#include "objects/Food.h"
 #include "objects/rocks/RockLayer.h"
+#include "objects/Water.h"
 #include <filesystem>
+#include <random>
+#include <vector>
 
-FishTank ft(32.0f, 24.0f, 20.0f, Point(0.0f, 0.0f, 0.0f), 0.4, 0.2f);
+FishTank ft(32.0f, 24.0f, 20.0f, Point(0.0f, 0.0f, 0.0f), 0.4, 0.1f);
 Lamp lamp(Point(0.0f, -12.0f, 10.0f), Point(0.0f, 12.0f, 10.0f), 5.5f, 0.9f);
-Cuboid sandFloor(31.1f, 2.1, 19.1f, Point(0.0f, -10.5f, 0.0f));
-Cuboid rockBounds(31.1f, 22, 19.1f, Point(0.0f, 1, 0.0f));
+Cuboid sandFloor(31, 2, 19, Point(0.0f, -10.5f, 0.0f));
+Cuboid rockBounds(31.1f, 20, 19.1f, Point(0.0f, 0, 0.0f));
 Cuboid fishBounds(26.0f, 24.0f, 14.0f, Point(0.0f, 0.0f, 0.0f));
-
+Water water(rockBounds, 0.6f, 10);
 RockLayer rl(rockBounds,1);
+
 Plant p1(15, 0.7, 0.3, 0.5, 20);
 Plant p2(15, 1, 0.5, 1, 20);
-Plant p3(8, 0.5, 2, 0.5, 10);
+Plant p3(8, 0.5, 0.2, 0.5, 10);
 Plant p4(5, 0.3, 1, 1, 10);
 Plant p5(8, 0.3, 0.5, 0.2, 10);
 
@@ -71,9 +76,11 @@ Camera camera;
 float rotX = 0, rotY = 0;
 bool isDragging = false;
 double lastMouseX = 0.0, lastMouseY = 0.0;
-double fishAngle = 0.0;
+double fishAngle = 0.0, fishAngle2 = 0.0, foodHeight = 10;
 int lightCounter = 0;
 Light mainLight;
+std::vector<Food> foods;
+const float floorHeight = sandFloor.getTopAngle1().y + 5;
 
 void toggleLight();
 void cursorPositionCallback(GLFWwindow *window, double xposition, double yposition);
@@ -109,6 +116,9 @@ int main()
     unsigned int sandTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/sand 3.jpg").string());
     p1.setTexture(leafTexture);
 
+    f1.setPos(Point());
+    f2.setPos(Point(-5,-5,-5));
+    f3.setPos(Point(1,5,-6));
     Skybox skybox(std::filesystem::path(ASSET_DIR) / "skybox" / "s2");
     while (!glfwWindowShouldClose(window))
     {
@@ -135,7 +145,7 @@ int main()
         glRotatef(rotY, 1.0f, 0.0f, 0.0f);
         glRotatef(rotX, 0.0f, 1.0f, 0.0f);
 
-        lamp.draw();
+        // lamp.draw();
         skybox.draw();
         sandFloor.draw(sandTexture);
         rl.draw(sandTexture);
@@ -163,21 +173,25 @@ int main()
             plants[i + 12]->draw(fishAngle);
             glPopMatrix();
         }
-
         glPushMatrix();
-        fishAngle += 0.07;
-        glTranslated(0, -7, 0);
-        f1.draw(fishAngle,fishBounds);
-        glTranslated(0, 4, 0);
-        f2.draw(fishAngle,fishBounds);
-        glTranslated(0, 4, 0);
-        f3.draw(fishAngle,fishBounds);
-        glTranslated(0, 4, 0);
-        f4.draw(fishAngle,fishBounds);
-        glTranslated(0, 4, 0);
-        f5.draw(fishAngle,fishBounds);
+        fishAngle += 0.1;
+        fishAngle2 += 0.05;
+
+        for (Food& food : foods)
+        {
+            food.goDown();
+            food.draw(food.pos, leafTexture);
+        }
+
+        glTranslated(0, -2, 0);
+        f1.draw(fishAngle2, fishBounds, foods);
+        f2.draw(fishAngle, fishBounds, foods);
+        f3.draw(fishAngle, fishBounds, foods);
+        // f4.draw(fishAngle,fishBounds);
+        // f5.draw(fishAngle,fishBounds);
         glPopMatrix();
 
+        water.draw(fishAngle);
         ft.draw();
 
         glPopMatrix();
@@ -240,6 +254,21 @@ void toggleLight(){
     }
 }
 
+void throwFood(){
+    static std::random_device randomDevice;
+    static std::mt19937 generator(randomDevice());
+    static std::uniform_int_distribution<int> xMagnitude(4, 10);
+    static std::uniform_int_distribution<int> zMagnitude(1, 6);
+    static std::uniform_int_distribution<int> sign(0, 1);
+
+    for (const float y : {5.0f, 10.0f, 6.0f, 10.0f})
+    {
+        const float x = static_cast<float>(xMagnitude(generator) * (sign(generator) == 0 ? -1 : 1));
+        const float z = static_cast<float>(zMagnitude(generator) * (sign(generator) == 0 ? -1 : 1));
+        foods.push_back(Food(Point(x, y, z), floorHeight));
+    }
+}
+
 void keyCallback(GLFWwindow *window, int key, int scancode, int action, int mods)
 {
     if (action != GLFW_PRESS && action != GLFW_REPEAT)
@@ -257,8 +286,10 @@ void keyCallback(GLFWwindow *window, int key, int scancode, int action, int mods
         camera.translateForward(0.5f);
     else if (key == GLFW_KEY_S)
         camera.translateForward(-0.5f);
-    else if (key == 76)
+    else if (key == GLFW_KEY_L)
         toggleLight();
+    else if (key == GLFW_KEY_F)
+        throwFood();
     else if (key == GLFW_KEY_ESCAPE)
         glfwSetWindowShouldClose(window, GLFW_TRUE);
     else
