@@ -4,8 +4,8 @@
 #include <limits>
 #include <vector>
 
-Fish::Fish(const FishBody &body, const FishTail &tail, const FishFins &fins, const Color &color)
-    : body(body), tail(tail), fins(fins), color(color), pos(Point()), mouthOffset(body.getMouthPoint().copyPlus(-1.5,0,0)), rotationAroundY(M_PI - 3 * random01()), rotationAroundZ(0), turnAngle(0) {}
+Fish::Fish(const FishBody &body, const FishTail &tail, const FishFin &leftFin, const FishFin &rightFin, const Color &color)
+    : body(body), tail(tail), leftFin(leftFin), rightFin(rightFin), color(color), pos(Point()), mouthOffset(body.getMouthPoint().copyPlus(-1.5,0,0)), rotationAroundY(M_PI - 3 * random01()), rotationAroundZ(0), turnAngle(0), finOpening(1), ocfin(1), maxFinOpening(40), reverse(false) {}
 
 void Fish::draw(double angle, Cuboid bounds, std::vector<Food> &foods)
 {
@@ -55,6 +55,7 @@ void Fish::draw(double angle, Cuboid bounds, std::vector<Food> &foods)
 
 void Fish::draw(double angle, Cuboid bounds, Point follow)
 {
+    updateFinOpening();
     const Point mouth = getMouthPosition(angle);
     const float dx = follow.x - mouth.x;
     const float dy = follow.y - mouth.y;
@@ -87,12 +88,15 @@ void Fish::draw(double angle, Cuboid bounds, Point follow)
     glRotated(std::sin(angle) * 30.0f / M_PI, 0, 1, 0);
     glTranslated(-1.5, 0, 0);
     body.draw();
+    leftFin.draw(finOpening);
+    rightFin.draw(finOpening);
     tail.draw(body.getTailUpperPoint(), body.getTailLowerPoint(), angle);
     glPopMatrix();
 }
 
 void Fish::draw(double angle, Cuboid bounds)
 {
+    updateFinOpening();
     rotationAroundZ -= rotationAroundZ * 0.01f;
     pos = pos.copyPlus(0.05f * std::sin(rotationAroundY), 0, 0.05f * std::cos(rotationAroundY));
 
@@ -114,6 +118,8 @@ void Fish::draw(double angle, Cuboid bounds)
     glRotated(std::sin(angle) * 30.0f / M_PI, 0, 1, 0);
     glTranslated(-1.5, 0, 0);
     body.draw();
+    leftFin.draw(finOpening);
+    rightFin.draw(finOpening);
     tail.draw(body.getTailUpperPoint(), body.getTailLowerPoint(), angle);
     glPopMatrix();
 }
@@ -121,6 +127,28 @@ void Fish::draw(double angle, Cuboid bounds)
 void Fish::setPos(const Point &p)
 {
     pos = p;
+}
+
+void Fish::updateFinOpening()
+{
+    if (reverse)
+    {
+        finOpening -= ocfin;
+        if (finOpening <= 0.1f)
+        {
+            finOpening = 0.0f;
+            reverse = false;
+        }
+    }
+    else
+    {
+        finOpening += ocfin;
+        if (finOpening >= maxFinOpening)
+        {
+            finOpening = maxFinOpening;
+            reverse = true;
+        }
+    }
 }
 
 Point Fish::getMouthPosition(double angle) const

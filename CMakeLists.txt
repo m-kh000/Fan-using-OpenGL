@@ -37,7 +37,7 @@ add_executable(app
     src/objects/fish/Fish.cpp
     src/objects/fish/FishBody.cpp
     src/objects/fish/FishTail.cpp
-    src/objects/fish/FishFins.cpp
+    src/objects/fish/FishFin.cpp
     src/objects/rocks/Rock.cpp
     src/objects/rocks/RockLayer.cpp
     include/GLTexture.cpp

@@ -1,5 +1,5 @@
 #include "Water.h"
-
+#include "../helpers/Helper.h"
 #include <algorithm>
 #include <cmath>
 #include <vector>
@@ -34,7 +34,7 @@ void Water::draw(double angle)
     for (int i = 0; i < numberOfPoints; ++i)
     {
         const float t = static_cast<float>(i) / static_cast<float>(numberOfPoints - 1);
-        const float wave = strength * std::cos(angle + t * 6.0f);
+        const float wave = strength * std::cos(angle + t * 13.0f);
         frontWave.emplace_back(
             leftFront.x + (rightFront.x - leftFront.x) * t,
             leftFront.y + (rightFront.y - leftFront.y) * t + wave,
@@ -52,18 +52,10 @@ void Water::draw(double angle)
     glDepthMask(GL_FALSE);
     glColor4f(0.15f, 0.55f, 0.85f, 0.2f);
 
-    glBegin(GL_QUADS);
-
     for (int i = 0; i < numberOfPoints - 1; ++i)
     {
-        glNormal3f(0.0f, 1.0f, 0.0f);
-        glVertex3f(frontWave[i].x, frontWave[i].y, frontWave[i].z);
-        glVertex3f(frontWave[i + 1].x, frontWave[i + 1].y, frontWave[i + 1].z);
-        glVertex3f(backWave[i + 1].x, backWave[i + 1].y, backWave[i + 1].z);
-        glVertex3f(backWave[i].x, backWave[i].y, backWave[i].z);
+        Helper::fillFace({frontWave[i], frontWave[i + 1], backWave[i + 1], backWave[i]});
     }
-
-    glEnd();
 
     glNormal3f(0.0f, 0.0f, 1.0f);
     glBegin(GL_POLYGON);

@@ -5,7 +5,7 @@
 
 #include "FishBody.h"
 #include "FishTail.h"
-#include "FishFins.h"
+#include "FishFin.h"
 #include "../Food.h"
 #include "../Point.h"
 #include "../Cuboid.h"
@@ -14,9 +14,9 @@
 class Fish
 {
 public:
-    Fish(const FishBody& body, const FishTail& tail, const FishFins& fins, const Color& color);
+    Fish(const FishBody &body, const FishTail &tail, const FishFin &leftFins, const FishFin &rightFins, const Color &color);
 
-    void draw(double angle, Cuboid bounds, std::vector<Food>& foods);
+    void draw(double angle, Cuboid bounds, std::vector<Food> &foods);
     void draw(double angle, Cuboid bounds, Point follow);
     void draw(double angle, Cuboid bounds);
 
@@ -25,15 +25,20 @@ public:
 private:
     FishBody body;
     FishTail tail;
-    FishFins fins;
+    FishFin leftFin, rightFin;
     Color color;
     Point pos;
     Point mouthOffset;
     float rotationAroundY;
     float rotationAroundZ;
     float turnAngle;
+    float finOpening;
+    float ocfin;
+    float maxFinOpening;
+    bool reverse;
 
     Point getMouthPosition(double angle) const;
+    void updateFinOpening();
 
     static float random01()
     {
