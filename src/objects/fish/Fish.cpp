@@ -82,7 +82,7 @@ void Fish::draw(double angle, Cuboid bounds, Point follow)
 
     glColor3f(color.r, color.g, color.b);
     glPushMatrix();
-    glTranslated(pos.x, pos.y+2, pos.z);
+    glTranslated(pos.x, pos.y, pos.z);
     glRotated(rotationAroundY * 180.0f / M_PI - 90.0f, 0, 1, 0);
     glRotated(rotationAroundZ * 180.0f / M_PI + 180.0f, 0, 0, 1);
     glRotated(std::sin(angle) * 30.0f / M_PI, 0, 1, 0);
@@ -112,7 +112,7 @@ void Fish::draw(double angle, Cuboid bounds)
 
     glColor3f(color.r, color.g, color.b);
     glPushMatrix();
-    glTranslated(pos.x, pos.y+2, pos.z);
+    glTranslated(pos.x, pos.y, pos.z);
     glRotated(rotationAroundY * 180.0f / M_PI - 90.0f, 0, 1, 0);
     glRotated(rotationAroundZ * 180.0f / M_PI + 180.0f, 0, 0, 1);
     glRotated(std::sin(angle) * 30.0f / M_PI, 0, 1, 0);

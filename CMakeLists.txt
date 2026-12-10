@@ -26,6 +26,7 @@ add_executable(app
     src/helpers/Light.cpp
     src/helpers/Helper.cpp
     src/objects/Cuboid.cpp
+    src/objects/Table.cpp
     src/objects/Bulb.cpp
     src/objects/Lamp.cpp
     src/objects/Skybox.cpp

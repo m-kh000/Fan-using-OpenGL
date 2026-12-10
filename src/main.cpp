@@ -14,6 +14,7 @@
 #include "objects/Food.h"
 #include "objects/rocks/RockLayer.h"
 #include "objects/Water.h"
+#include "objects/Table.h"
 #include <filesystem>
 #include <random>
 #include <vector>
@@ -23,8 +24,9 @@ Lamp lamp(Point(0.0f, -12.0f, -10.0f), Point(0.0f, 12.0f, -10.0f), 5.5f, 0.9f,M_
 Cuboid sandFloor(31, 2, 19, Point(0.0f, -10.5f, 0.0f));
 Cuboid rockBounds(31.1f, 20, 19.1f, Point(0.0f, 0, 0.0f));
 Cuboid fishBounds(26.0f, 24.0f, 14.0f, Point(0.0f, 0.0f, 0.0f));
-Water water(rockBounds, 0.6f, 20);
+Water water(rockBounds, 0.6f, 30);
 RockLayer rl(rockBounds,1);
+Table table(Cuboid(35, 4, 22, Point(0.0f, -14, 0.0f)),35);
 
 Plant p1(15, 0.7, 0.3, 0.5, 20);
 Plant p2(15, 1, 0.5, 1, 20);
@@ -102,6 +104,7 @@ int main()
     camera.translateForward(-40);
     unsigned int leafTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/leaf 3.jpg").string());
     unsigned int sandTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/sand 3.jpg").string());
+    unsigned int woodTexture = LoadTexture((std::filesystem::path(ASSET_DIR) / "textures/wood 1.jpg").string());
     p1.setTexture(leafTexture);
 
     f1.setPos(Point());
@@ -161,22 +164,20 @@ int main()
             plants[i + 12]->draw(fishAngle);
             glPopMatrix();
         }
-        glPushMatrix();
         fishAngle += 0.1;
         fishAngle2 += 0.05;
 
         for (Food& food : foods)
         {
             food.goDown();
-            food.draw(food.pos, leafTexture);
+            food.draw(food.pos, woodTexture);
         }
 
-        glTranslated(0, -2, 0);
         f1.draw(fishAngle2, fishBounds, foods);
         f2.draw(fishAngle, fishBounds, foods);
         f3.draw(fishAngle, fishBounds, foods);
-        glPopMatrix();
 
+        table.draw(woodTexture);
         water.draw(fishAngle);
         ft.draw();
 
